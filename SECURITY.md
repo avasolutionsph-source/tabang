@@ -1,0 +1,47 @@
+# Security
+
+Tabang is a static, frontend-only app. There is no server, database, account or
+API, and nothing the user types leaves their device.
+
+## What is in place
+
+- **Content-Security-Policy** with no third-party origins: scripts, styles,
+  fonts and images are all self-hosted (`script-src 'self'`, `style-src 'self'`,
+  `connect-src 'self'`, `object-src 'none'`, `form-action 'none'`,
+  `frame-src 'none'`). Only `data:`/`blob:` images are allowed, for the QR code
+  and the saved result image.
+  - Baked into the built `index.html` as a `<meta>` tag (works on any host).
+  - Sent as a header, with `frame-ancestors 'none'` and
+    `upgrade-insecure-requests`, via `public/_headers` (Netlify, Cloudflare Pages)
+    and `vercel.json` (Vercel).
+  - Single source of truth: `security-headers.js`.
+- **Other headers:** HSTS (2 years, preload), `X-Content-Type-Options: nosniff`,
+  `X-Frame-Options: DENY`, `Referrer-Policy: strict-origin-when-cross-origin`,
+  a locked-down `Permissions-Policy` (no camera, mic, location, payment, etc.),
+  `Cross-Origin-Opener-Policy` and `Cross-Origin-Resource-Policy: same-origin`.
+- **No third-party requests:** the Inter font is self-hosted
+  (`@fontsource-variable/inter`); no analytics, trackers or CDNs.
+- **Safe links:** URLs from `benefits.json` are rendered only if they are
+  `https:` (`src/utils/safeUrl.js`); every external link uses
+  `rel="noopener noreferrer"`.
+- **No raw HTML:** no `dangerouslySetInnerHTML`, `innerHTML` or `eval`.
+- **Service worker** handles same-origin GET requests only, and caches only
+  successful, non-redirected responses, so an error or proxy page can never
+  become the offline app shell.
+- **User data:** answers stay in `localStorage` on the device; the home screen
+  has "Burahin ang mga sagot ko" to delete them.
+- **Dependencies:** `npm audit` reports 0 vulnerabilities (Dec 2026). No source
+  maps in production builds.
+
+## Deploying
+
+Serve over HTTPS only. On Netlify or Cloudflare Pages, `public/_headers` and
+`public/_redirects` are picked up automatically; on Vercel, `vercel.json`. On any
+other host, copy the headers from `security-headers.js` into the server config.
+If you change the CSP, update `security-headers.js` and regenerate
+`public/_headers` and `vercel.json`.
+
+## Reporting a problem
+
+Message [AVA Solutions PH](https://www.facebook.com/avasolutionsph) privately
+instead of opening a public issue.

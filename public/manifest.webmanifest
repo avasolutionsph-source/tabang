@@ -1,0 +1,16 @@
+{
+  "name": "Tabang – Gabay sa mga benepisyo",
+  "short_name": "Tabang",
+  "description": "Alamin kung saang programa ng gobyerno at ng Naga City ka puwedeng kwalipikado. Hindi opisyal na app ng gobyerno. Gawa ng AVA Solutions PH.",
+  "lang": "fil",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1B72B5",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,2830 @@
+{
+  "benefits": [
+    {
+      "id": "4ps",
+      "name": "Pantawid Pamilyang Pilipino Program (4Ps)",
+      "agency": "DSWD",
+      "description": "Conditional cash grants for poor households with children or a pregnant member: health grant ₱750/month, education grant ₱300–₱700/month per child, rice subsidy ₱600/month, plus a First 1,000 Days grant of ₱750/month for pregnant members and children 0–2 (since mid-2026).",
+      "maxAmount": null,
+      "monthlyBenefit": true,
+      "legalBasis": "Republic Act No. 11310 (4Ps Act of 2019)",
+      "url": "https://pantawid.dswd.gov.ph/",
+      "eligibility": {
+        "incomeThreshold": 12000,
+        "requirements": [
+          "poor_household",
+          "has_children",
+          "pregnant"
+        ]
+      },
+      "grantDetails": [
+        {
+          "type": "Health Grant",
+          "amount": "₱750/month"
+        },
+        {
+          "type": "First 1,000 Days (pregnant / child 0–2)",
+          "amount": "₱750/month"
+        },
+        {
+          "type": "Education (Daycare/Elementary)",
+          "amount": "₱300/month per child"
+        },
+        {
+          "type": "Education (Junior High)",
+          "amount": "₱500/month per child"
+        },
+        {
+          "type": "Education (Senior High)",
+          "amount": "₱700/month per child"
+        },
+        {
+          "type": "Rice Subsidy",
+          "amount": "₱600/month"
+        }
+      ],
+      "conditions": [
+        "Pregnant women must avail pre- and post-natal care",
+        "Children 0-5 must receive regular health check-ups",
+        "Children 3-18 must be enrolled with 85% attendance",
+        "Parents must attend Family Development Sessions"
+      ],
+      "documents": [
+        "Birth Certificates of Children",
+        "Certificate of Live Birth (if pregnant)",
+        "School Enrollment Certificates",
+        "Valid IDs of parents",
+        "Barangay Clearance",
+        "Must be in Listahanan database"
+      ],
+      "howToApply": "Register at your Barangay Hall and wait for DSWD assessment team visit.",
+      "icon": "users",
+      "sources": [
+        "https://pantawid.dswd.gov.ph/",
+        "https://mb.com.ph/2026/07/17/marcos-extends-4ps-aid-beyond-7-year-limit"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "aics-medical",
+      "name": "AICS Medical Assistance",
+      "agency": "DSWD",
+      "description": "Help with hospital bills, medicines and procedures, mostly through a guarantee letter (GL) to the hospital or pharmacy of up to ₱150,000. Open to anyone in a crisis situation, including near-poor and middle-income families (AICS absorbed the former AKAP in 2026). Amount is assessed by a social worker.",
+      "maxAmount": 150000,
+      "url": "https://aics.dswd.gov.ph/services/",
+      "eligibility": {
+        "requirements": [
+          "indigent",
+          "medical_need"
+        ]
+      },
+      "documents": [
+        "Valid ID",
+        "Barangay Certificate of Indigency",
+        "Medical Certificate/Abstract from hospital",
+        "Hospital Bill or Prescription",
+        "Social Case Study Report"
+      ],
+      "howToApply": "Visit nearest DSWD Field Office with requirements. Undergo interview with social worker.",
+      "icon": "heart-pulse",
+      "sources": [
+        "https://mb.com.ph/2026/01/18/aics-to-absorb-39m-akap",
+        "https://mb.com.ph/2026/06/25/dswd-shifts-to-guarantee-letters"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "aics-burial",
+      "name": "AICS Burial Assistance",
+      "agency": "DSWD",
+      "description": "Help with funeral and burial costs for a family member who died. Open to anyone in a crisis situation, including near-poor and middle-income families (AICS absorbed the former AKAP in 2026). Amount is assessed by a social worker.",
+      "maxAmount": null,
+      "url": "https://aics.dswd.gov.ph/services/",
+      "eligibility": {
+        "requirements": [
+          "indigent",
+          "death_in_family"
+        ]
+      },
+      "documents": [
+        "Valid ID of Claimant",
+        "Death Certificate (PSA or Local Civil Registrar)",
+        "Barangay Certificate of Indigency",
+        "Funeral Contract or Official Receipt",
+        "Social Case Study Report"
+      ],
+      "howToApply": "Visit nearest DSWD Field Office within 30 days of death.",
+      "icon": "flower-2",
+      "sources": [
+        "https://mb.com.ph/2026/01/18/aics-to-absorb-39m-akap",
+        "https://mb.com.ph/2026/06/25/dswd-shifts-to-guarantee-letters"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "aics-educational",
+      "name": "AICS Educational Assistance",
+      "agency": "DSWD",
+      "description": "Help with school expenses for students from families in a crisis situation. Open to anyone in a crisis situation, including near-poor and middle-income families (AICS absorbed the former AKAP in 2026). Amount is assessed by a social worker.",
+      "maxAmount": null,
+      "url": "https://aics.dswd.gov.ph/services/",
+      "eligibility": {
+        "requirements": [
+          "indigent",
+          "student"
+        ]
+      },
+      "documents": [
+        "Valid ID",
+        "Certificate of Enrollment/Registration",
+        "Barangay Certificate of Indigency",
+        "Assessment of Fees or Statement of Account"
+      ],
+      "howToApply": "Visit nearest DSWD Field Office during enrollment period.",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://mb.com.ph/2026/01/18/aics-to-absorb-39m-akap",
+        "https://mb.com.ph/2026/06/25/dswd-shifts-to-guarantee-letters"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "social-pension",
+      "name": "Social Pension for Indigent Senior Citizens",
+      "agency": "DSWD",
+      "description": "₱1,000 a month (paid ₱3,000 quarterly) for indigent senior citizens 60+ with no regular pension or support. The PhilSys National ID is the main ID for payouts since April 2026.",
+      "maxAmount": 1000,
+      "monthlyBenefit": true,
+      "budget2024": "₱49.807 billion",
+      "beneficiaries": "~4 million seniors",
+      "legalBasis": "Republic Act No. 11916",
+      "url": "https://www.dswd.gov.ph/programs/social-pension-for-indigent-senior-citizens/",
+      "eligibility": {
+        "ageMin": 60,
+        "incomeThreshold": 10000,
+        "requirements": [
+          "senior",
+          "indigent",
+          "no_pension"
+        ]
+      },
+      "documents": [
+        "Senior Citizen ID",
+        "Barangay Certificate of Indigency",
+        "Birth Certificate or Baptismal Certificate",
+        "Certificate of No Pension (GSIS/SSS/PVAO)",
+        "2 pcs 1x1 Photo"
+      ],
+      "paymentSchedule": "Monthly, bi-monthly, or quarterly",
+      "howToApply": "Register at your City/Municipal Social Welfare Office (C/MSWDO) or OSCA.",
+      "icon": "person-standing",
+      "sources": [
+        "https://mb.com.ph/2026/03/14/senior-citizens-pension-payouts-to-require-national-id"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "slp",
+      "name": "Sustainable Livelihood Program (SLP)",
+      "agency": "DSWD",
+      "description": "Livelihood help for poor families: ₱15,000 seed capital for a micro-enterprise, or ₱5,000 employment assistance, plus up to ₱15,000 skills training. Priority for 4Ps families.",
+      "maxAmount": 15000,
+      "url": "https://livelihood.dswd.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "poor_household",
+          "willing_to_train"
+        ]
+      },
+      "tracks": [
+        {
+          "name": "Microenterprise Development",
+          "desc": "Seed capital and skills training for business"
+        },
+        {
+          "name": "Employment Facilitation",
+          "desc": "Skills training and job matching"
+        }
+      ],
+      "documents": [
+        "Valid ID",
+        "Barangay Certificate",
+        "Certificate of Indigency or Listahanan listing"
+      ],
+      "howToApply": "Apply through your Barangay or City/Municipal Social Welfare Office.",
+      "icon": "briefcase",
+      "sources": [
+        "https://fo1.dswd.gov.ph/programs/poverty-reduction-programs/sustainable-livelihood-program/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "tupad",
+      "name": "TUPAD (Tulong Panghanapbuhay sa Ating Disadvantaged Workers)",
+      "agency": "DOLE",
+      "description": "Emergency employment for displaced, underemployed and seasonal workers, paid the regional minimum wage (₱480/day in Bicol from Dec 2026) for 10 to 30 days.",
+      "maxAmount": 14400,
+      "url": "https://www.dole.gov.ph/tupad-contents/",
+      "eligibility": {
+        "ageMin": 18,
+        "requirements": [
+          "displaced_worker",
+          "unemployed",
+          "underemployed"
+        ]
+      },
+      "typeOfWork": [
+        "Road clearing and repair",
+        "Debris cleanup",
+        "Reforestation",
+        "Coastal resource management",
+        "Community sanitation"
+      ],
+      "documents": [
+        "Valid ID",
+        "Barangay Certificate of Residency (6 months)",
+        "Certificate of Displacement (if applicable)"
+      ],
+      "howToApply": "Register at Public Employment Service Office (PESO) or apply through your Barangay/LGU.",
+      "icon": "hard-hat",
+      "sources": [
+        "https://www.bworldonline.com/economy/2026/03/24/738441/bicol-regional-minimum-wage-set-at-p480-per-day/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "dilp",
+      "name": "DOLE Integrated Livelihood Program (DILP)",
+      "agency": "DOLE",
+      "description": "DOLE Kabuhayan: livelihood starter kit of up to ₱30,000 for individuals (bigger for groups), for the self-employed, informal sector and displaced workers. Free; report fixers to hotline 1349.",
+      "maxAmount": 30000,
+      "url": "https://bwsc.dole.gov.ph/",
+      "eligibility": {
+        "ageMin": 18,
+        "requirements": [
+          "with_viable_project"
+        ]
+      },
+      "grantTypes": [
+        {
+          "name": "Individual Livelihood",
+          "amount": "Up to ₱20,000"
+        },
+        {
+          "name": "Group Livelihood",
+          "amount": "Up to ₱100,000 (5+ members)"
+        }
+      ],
+      "documents": [
+        "Valid ID",
+        "Barangay Certificate",
+        "Livelihood Project Proposal",
+        "Certificate of Indigency (if applicable)"
+      ],
+      "howToApply": "Apply at your nearest DOLE Regional/Provincial/Field Office.",
+      "icon": "briefcase",
+      "sources": [
+        "https://mb.com.ph/2025/07/14/dole-reminds-public-livelihood-aid-is-free-of-charge"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "spes",
+      "name": "Special Program for Employment of Students (SPES)",
+      "agency": "DOLE",
+      "description": "Summer or vacation job for students and out-of-school youth aged 15–30, paid minimum wage for 20–52 days (60% by employer, 40% by DOLE).",
+      "maxAmount": null,
+      "url": "https://www.dole.gov.ph/special-program-of-the-employment-of-students-spes-contents/",
+      "eligibility": {
+        "ageMin": 15,
+        "ageMax": 30,
+        "requirements": [
+          "student",
+          "indigent"
+        ]
+      },
+      "documents": [
+        "Birth Certificate",
+        "Certificate of Enrollment",
+        "Certificate of Grades",
+        "Barangay Certificate of Indigency",
+        "Parent's ITR or Certificate of No Income"
+      ],
+      "howToApply": "Apply through Public Employment Service Office (PESO) before summer/Christmas vacation.",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://www.deped.gov.ph/2025/03/03/guidelines-on-the-implementation-of-the-special-program-for-employment-of-students-spes-2025/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "gip",
+      "name": "Government Internship Program (GIP)",
+      "agency": "DOLE",
+      "description": "Paid internship in government offices for young people. The stipend is tied to the regional minimum wage; rules revised in July 2026 (DOLE DO 204-C).",
+      "maxAmount": null,
+      "allowance": "75% of minimum wage",
+      "url": "https://www.dole.gov.ph/government-internship-program-gip-contents/",
+      "eligibility": {
+        "ageMin": 18,
+        "ageMax": 30,
+        "requirements": [
+          "new_graduate",
+          "out_of_school_youth"
+        ]
+      },
+      "documents": [
+        "Valid ID",
+        "Diploma or Transcript of Records",
+        "Barangay Certificate",
+        "Birth Certificate"
+      ],
+      "howToApply": "Apply at PESO or DOLE Regional Office.",
+      "icon": "briefcase",
+      "sources": [
+        "https://www.dole.gov.ph/government-internship-program-gip-contents/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pwd-discount",
+      "name": "PWD Discount and Benefits",
+      "agency": "Multiple",
+      "description": "20% discount + VAT exemption on medicines, medical services, transportation, hotels, restaurants, and recreation. Based on RA 10754.",
+      "maxAmount": null,
+      "legalBasis": "RA 7277, RA 9442, RA 10754",
+      "url": "https://ncda.gov.ph/disability-laws/republic-acts/republic-act-10754/",
+      "eligibility": {
+        "requirements": [
+          "pwd"
+        ]
+      },
+      "discounts": [
+        {
+          "category": "Medicines",
+          "discount": "20% + VAT exempt"
+        },
+        {
+          "category": "Medical/Dental Services",
+          "discount": "20% + VAT exempt"
+        },
+        {
+          "category": "Transportation",
+          "discount": "20%"
+        },
+        {
+          "category": "Hotels & Restaurants",
+          "discount": "20%"
+        },
+        {
+          "category": "Theaters & Recreation",
+          "discount": "20%"
+        }
+      ],
+      "documents": [
+        "PWD ID Card",
+        "Medical Certificate specifying disability type",
+        "Barangay Certificate of Residency",
+        "2 pcs 1x1 Photo"
+      ],
+      "howToApply": "Apply for PWD ID at your City/Municipal Social Welfare Office.",
+      "icon": "accessibility",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://newsinfo.inquirer.net/1920794"
+      ]
+    },
+    {
+      "id": "senior-discount",
+      "name": "Senior Citizen Discount and Benefits",
+      "agency": "Multiple",
+      "description": "20% discount + VAT exemption on medicines, medical services, transportation, restaurants. 5% discount on utilities. Based on RA 9994.",
+      "maxAmount": null,
+      "legalBasis": "Republic Act No. 9994 (Expanded Senior Citizens Act)",
+      "url": "https://www.officialgazette.gov.ph/2010/02/15/republic-act-no-9994/",
+      "eligibility": {
+        "ageMin": 60,
+        "requirements": [
+          "senior"
+        ]
+      },
+      "discounts": [
+        {
+          "category": "Medicines",
+          "discount": "20% + VAT exempt"
+        },
+        {
+          "category": "Medical/Dental Services",
+          "discount": "20% + VAT exempt"
+        },
+        {
+          "category": "Transportation",
+          "discount": "20%"
+        },
+        {
+          "category": "Domestic Flights",
+          "discount": "20%"
+        },
+        {
+          "category": "Hotels & Restaurants",
+          "discount": "20%"
+        },
+        {
+          "category": "Water (up to 30 cu.m.)",
+          "discount": "5%"
+        },
+        {
+          "category": "Electricity (up to 100 kWh)",
+          "discount": "5%"
+        }
+      ],
+      "documents": [
+        "Senior Citizen ID from OSCA",
+        "Valid government ID",
+        "Birth Certificate or proof of age",
+        "2 pcs 1x1 Photo"
+      ],
+      "howToApply": "Apply for Senior Citizen ID at your City/Municipal Office for Senior Citizens Affairs (OSCA).",
+      "icon": "person-standing",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://newsinfo.inquirer.net/1920794"
+      ]
+    },
+    {
+      "id": "centenarian-gift",
+      "name": "Centenarian Gift",
+      "agency": "NCSC",
+      "description": "Cash gift for Filipinos reaching milestone ages: ₱10,000 at 80, 85, 90 and 95, and ₱100,000 at 100. Now handled by the National Commission of Senior Citizens (NCSC).",
+      "maxAmount": 100000,
+      "legalBasis": "Republic Act No. 11982 (Expanded Centenarians Act of 2024)",
+      "url": "https://www.dswd.gov.ph/programs/centenarian-gift/",
+      "eligibility": {
+        "ageMin": 80,
+        "requirements": [
+          "senior"
+        ]
+      },
+      "amounts": [
+        {
+          "age": 80,
+          "amount": "₱10,000"
+        },
+        {
+          "age": 85,
+          "amount": "₱10,000"
+        },
+        {
+          "age": 90,
+          "amount": "₱10,000"
+        },
+        {
+          "age": 95,
+          "amount": "₱10,000"
+        },
+        {
+          "age": 100,
+          "amount": "₱100,000"
+        }
+      ],
+      "documents": [
+        "Senior Citizen ID",
+        "Birth Certificate or Baptismal Certificate",
+        "Valid ID"
+      ],
+      "howToApply": "Register at OSCA. Gift is automatically processed upon reaching milestone age.",
+      "icon": "person-standing",
+      "sources": [
+        "https://www.philstar.com/headlines/2024/02/26/2336283"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "philhealth-indigent",
+      "name": "PhilHealth Indigent/Sponsored Program",
+      "agency": "PhilHealth",
+      "description": "Every Filipino is a PhilHealth member under the Universal Health Care Act. Poor families listed by DSWD, or patients assessed as unable to pay at the hospital (point-of-service), get their premiums paid by the government.",
+      "maxAmount": null,
+      "url": "https://www.philhealth.gov.ph/members/indigent/",
+      "eligibility": {
+        "incomeThreshold": 12000,
+        "requirements": [
+          "indigent",
+          "in_listahanan"
+        ]
+      },
+      "coverage": [
+        "Inpatient hospital care",
+        "Outpatient services",
+        "Medicines and diagnostics",
+        "Hemodialysis",
+        "Chemotherapy/Radiotherapy"
+      ],
+      "documents": [
+        "Barangay Certificate of Indigency",
+        "Valid ID",
+        "Birth Certificate",
+        "Listahanan certificate"
+      ],
+      "howToApply": "If identified in Listahanan, automatically enrolled. Otherwise, apply through LGU sponsorship.",
+      "icon": "shield-check",
+      "sources": [
+        "https://www.philhealth.gov.ph/circulars/2026/PC2026-0011.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "philhealth-konsulta",
+      "name": "PhilHealth YAKAP (formerly Konsulta)",
+      "agency": "PhilHealth",
+      "description": "Free primary care for every PhilHealth member: consultations, lab tests, cancer screening, and medicines through GAMOT (reported up to ₱20,000 a year). Register with a YAKAP clinic.",
+      "maxAmount": null,
+      "url": "https://www.philhealth.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "philhealth_member"
+        ]
+      },
+      "coverage": [
+        "Consultation services",
+        "Essential medicines",
+        "Laboratory tests",
+        "Preventive Oral Health Services (NEW 2025)"
+      ],
+      "documents": [
+        "PhilHealth ID or MDR",
+        "Valid ID"
+      ],
+      "howToApply": "Register through the eGovPH app, the PhilHealth Member Portal, a PhilHealth office, or any accredited YAKAP clinic.",
+      "icon": "shield-check",
+      "sources": [
+        "https://www.philhealth.gov.ph/news/up/article/2025/news_6889cbf12d887.php"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "tes",
+      "name": "Tertiary Education Subsidy (TES)",
+      "agency": "CHED/UniFAST",
+      "description": "Cash grant for college students from poor households: last official rate ₱20,000 per school year (₱10,000 per semester). 4Ps students come first. Amounts under RA 12325 are being revised for AY 2026–27.",
+      "maxAmount": 20000,
+      "legalBasis": "RA 10931 as amended by RA 12325 (2026)",
+      "url": "https://unifast.gov.ph/tes.html",
+      "eligibility": {
+        "requirements": [
+          "student",
+          "indigent",
+          "in_listahanan",
+          "good_standing"
+        ]
+      },
+      "amounts": [
+        {
+          "type": "Per school year",
+          "amount": "₱20,000"
+        },
+        {
+          "type": "Per semester",
+          "amount": "₱10,000"
+        }
+      ],
+      "coverage": [
+        "Computer rental/purchase",
+        "Books and supplies",
+        "Transportation",
+        "Lodging and board"
+      ],
+      "documents": [
+        "Certificate of Enrollment",
+        "Birth Certificate",
+        "Barangay Certificate of Indigency",
+        "4Ps ID or Listahanan certificate",
+        "Latest grades"
+      ],
+      "howToApply": "Apply through your school's TES Focal Person. School-based application only.",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://unifast.gov.ph/",
+        "https://tribune.net.ph/2026/09/04/marcos-signs-expanded-tertiary-education-aid-law"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "free-higher-ed",
+      "name": "Free Higher Education (FHE)",
+      "agency": "CHED",
+      "description": "Free tuition and school fees in state and local universities and colleges for a first undergraduate degree. RA 12325 adds a pilot aid for poor students in priority courses at private schools.",
+      "maxAmount": null,
+      "legalBasis": "RA 10931 as amended by RA 12325 (2026)",
+      "url": "https://ched.gov.ph/unified-financial-assistance-system-for-tertiary-education-unifast/",
+      "eligibility": {
+        "requirements": [
+          "student",
+          "enrolled_in_suc_luc"
+        ]
+      },
+      "coverage": [
+        "Full tuition fees",
+        "Miscellaneous fees"
+      ],
+      "documents": [
+        "Certificate of Enrollment in SUC/LUC",
+        "Valid ID"
+      ],
+      "howToApply": "Automatic for students enrolled in SUCs and LUCs.",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://tribune.net.ph/2026/09/04/marcos-signs-expanded-tertiary-education-aid-law"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "tesda-scholarship",
+      "name": "TESDA TVET Scholarship",
+      "agency": "TESDA",
+      "description": "Free technical-vocational training programs with Training Support Fund. Covers NC I to NC IV programs in various skills.",
+      "maxAmount": null,
+      "url": "https://www.tesda.gov.ph/About/TESDA/1279",
+      "eligibility": {
+        "ageMin": 15,
+        "requirements": [
+          "hs_graduate"
+        ]
+      },
+      "programs": [
+        "Automotive servicing",
+        "Computer systems servicing",
+        "Housekeeping",
+        "Food and beverage services",
+        "Welding",
+        "Electrical installation",
+        "And many more..."
+      ],
+      "documents": [
+        "Valid ID",
+        "Birth Certificate",
+        "High School Diploma or Form 137/SF10",
+        "2 pcs 1x1 Photo"
+      ],
+      "howToApply": "Visit nearest TESDA Provincial/District Office or accredited training center.",
+      "icon": "wrench",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.tesda.gov.ph/About/TESDA/1279/"
+      ]
+    },
+    {
+      "id": "solo-parent",
+      "name": "Solo Parent Benefits",
+      "agency": "DSWD/LGU",
+      "description": "Solo Parent ID benefits: 10% discount and VAT exemption on baby items, 7 days parental leave, priority in housing and livelihood, and a ₱1,000 monthly subsidy from the city for solo parents earning minimum wage or less.",
+      "maxAmount": 1000,
+      "legalBasis": "Republic Act No. 11861 (Expanded Solo Parents Welfare Act of 2022)",
+      "url": "https://www.officialgazette.gov.ph/2000/11/07/republic-act-no-8972/",
+      "eligibility": {
+        "requirements": [
+          "solo_parent"
+        ]
+      },
+      "benefits": [
+        "Flexible work schedule",
+        "7-day parental leave",
+        "Livelihood assistance",
+        "Educational assistance for children"
+      ],
+      "documents": [
+        "Solo Parent ID from DSWD/LGU",
+        "Birth Certificates of Children",
+        "Proof of Solo Parenting status",
+        "Barangay Certificate",
+        "CENOMAR/Death Certificate/Court Decision (as applicable)"
+      ],
+      "howToApply": "Apply for Solo Parent ID at your City/Municipal Social Welfare Office.",
+      "icon": "user-check",
+      "monthlyBenefit": true,
+      "sources": [
+        "https://legacy.senate.gov.ph/republic_acts/ra%2011861.pdf",
+        "https://mb.com.ph/2026/02/19/not-all-solo-parents-qualify-under-expanded-law-dswd"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "disaster-relief",
+      "name": "Disaster Relief Assistance",
+      "agency": "DSWD/LGU",
+      "description": "Food packs and Emergency Cash Transfer for families hit by a disaster in an area under a State of Calamity. Cash = 75% of the regional daily minimum wage times 10–30 days (about ₱3,600–₱10,800 in Bicol).",
+      "maxAmount": 10800,
+      "url": "https://dromic.dswd.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "disaster_affected"
+        ]
+      },
+      "assistance": [
+        "Food packs",
+        "Non-food items (hygiene kits, sleeping materials)",
+        "Emergency shelter materials",
+        "Cash for work/food",
+        "Early recovery assistance"
+      ],
+      "documents": [
+        "Valid ID",
+        "Barangay Certificate",
+        "Proof of residence in affected area",
+        "Damage assessment (if applicable)"
+      ],
+      "howToApply": "Register at evacuation center or Barangay. DSWD teams conduct assessment for assistance.",
+      "icon": "cloud-rain",
+      "sources": [
+        "https://www.gmanetwork.com/news/topstories/nation/963534/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-membership",
+      "name": "OWWA Membership",
+      "agency": "OWWA",
+      "description": "OWWA membership for OFWs: US$25 contribution, valid per contract. Gives access to OWWA welfare, scholarship, livelihood and insurance benefits.",
+      "maxAmount": null,
+      "legalBasis": "Republic Act No. 10801 (OWWA Act)",
+      "url": "https://owwa.gov.ph/programs-and-services/",
+      "eligibility": {
+        "requirements": [
+          "ofw",
+          "active_owwa"
+        ]
+      },
+      "benefits": [
+        "Repatriation assistance",
+        "Death and disability benefits",
+        "Loan programs access",
+        "Skills training programs",
+        "Scholarship for dependents"
+      ],
+      "documents": [
+        "Valid passport",
+        "OFW ID or OEC",
+        "Employment contract",
+        "$25 USD membership fee"
+      ],
+      "howToApply": "Register at OWWA Regional Welfare Office or through Philippine Overseas Labor Office (POLO).",
+      "icon": "globe",
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-edsp",
+      "name": "OWWA EDSP Scholarship",
+      "agency": "OWWA",
+      "description": "₱60,000 per school year for a dependent of an active OWWA member taking a 4–5 year bachelor's course in the Philippines. Must be among the top passers of the DOST-SEI qualifying exam.",
+      "maxAmount": 60000,
+      "url": "https://owwa.gov.ph/programs-services/education-training/",
+      "eligibility": {
+        "requirements": [
+          "ofw_dependent",
+          "active_owwa",
+          "student"
+        ]
+      },
+      "coverage": [
+        "Full tuition and fees",
+        "Book allowance",
+        "Living allowance",
+        "Thesis/Project allowance"
+      ],
+      "documents": [
+        "OWWA membership proof",
+        "DOST examination result (Top 1000)",
+        "Certificate of enrollment",
+        "Birth certificate showing OFW parent"
+      ],
+      "howToApply": "Apply through OWWA Regional Office with DOST exam results during enrollment period.",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-odsp",
+      "name": "OWWA ODSP Scholarship",
+      "agency": "OWWA",
+      "description": "₱20,000 per school year for a dependent of an active OWWA member earning US$600 a month or less, taking a 4–5 year baccalaureate or associate course in the Philippines.",
+      "maxAmount": 20000,
+      "url": "https://owwa.gov.ph/programs-services/education-training/",
+      "eligibility": {
+        "requirements": [
+          "ofw_dependent",
+          "active_owwa",
+          "student",
+          "low_income_ofw"
+        ]
+      },
+      "coverage": [
+        "Tuition subsidy up to ₱20,000/year",
+        "Must be enrolled in SUC or CHED-recognized school"
+      ],
+      "documents": [
+        "OWWA membership proof",
+        "OFW's employment contract showing salary",
+        "Certificate of enrollment",
+        "Birth certificate",
+        "Income proof (under $400/month)"
+      ],
+      "howToApply": "Apply at OWWA Regional Welfare Office before school year starts.",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-sesp",
+      "name": "OWWA Skills Training (SESP)",
+      "agency": "OWWA",
+      "description": "Skills training of up to ₱14,500 per course at TESDA, MARINA or other accredited schools for OWWA members and their dependents.",
+      "maxAmount": 14500,
+      "url": "https://owwa.gov.ph/programs-services/education-training/",
+      "eligibility": {
+        "requirements": [
+          "ofw",
+          "active_owwa"
+        ]
+      },
+      "coverage": [
+        "Free TESDA/MARINA training",
+        "Training allowance",
+        "Assessment fee"
+      ],
+      "programs": [
+        "Caregiving NC II",
+        "Housekeeping NC II",
+        "Food and Beverage Services NC II",
+        "Welding NC I/II",
+        "Electrical Installation NC II"
+      ],
+      "documents": [
+        "OWWA membership",
+        "Training registration form",
+        "Valid ID",
+        "High school diploma"
+      ],
+      "howToApply": "Apply at OWWA Regional Office and enroll in TESDA-accredited training center.",
+      "icon": "wrench",
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-bpbh",
+      "name": "Balik-Pinas Balik-Hanapbuhay",
+      "agency": "OWWA",
+      "description": "Livelihood starter grant for returning or displaced OFWs plus entrepreneurship training: ₱20,000 for active members, ₱10,000 for inactive members with more than one contribution, ₱5,000 with one contribution.",
+      "maxAmount": 20000,
+      "url": "https://owwa.gov.ph/programs-services/social-services-and-family-welfare/",
+      "eligibility": {
+        "requirements": [
+          "ofw",
+          "displaced_ofw"
+        ]
+      },
+      "assistance": [
+        "Starter kit or business capital",
+        "Skills/Entrepreneurship training",
+        "Business development support"
+      ],
+      "qualifyingReasons": [
+        "Displaced due to war/conflict",
+        "Policy changes in host country",
+        "Illegal recruitment victim",
+        "Pandemic repatriation"
+      ],
+      "documents": [
+        "OWWA membership",
+        "Proof of displacement",
+        "Repatriation certificate",
+        "Business proposal/plan"
+      ],
+      "howToApply": "Apply at OWWA Regional Office within 2 years of return to Philippines.",
+      "icon": "briefcase",
+      "amounts": [
+        {
+          "type": "Active member",
+          "amount": "₱20,000"
+        },
+        {
+          "type": "Inactive, more than 1 contribution",
+          "amount": "₱10,000"
+        },
+        {
+          "type": "Inactive, 1 contribution",
+          "amount": "₱5,000"
+        }
+      ],
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-medplus",
+      "name": "OWWA MEDPlus",
+      "agency": "OWWA",
+      "description": "Pays the PhilHealth case-rate equivalent, up to ₱50,000 per OFW member, for dreaded diseases. Needs active OWWA and PhilHealth membership.",
+      "maxAmount": 50000,
+      "url": "https://owwa.gov.ph/programs-services/social-services-and-family-welfare/",
+      "eligibility": {
+        "requirements": [
+          "ofw",
+          "active_owwa",
+          "philhealth_member",
+          "medical_need"
+        ]
+      },
+      "coverage": [
+        "Hospitalization expenses",
+        "Medicines for dreaded diseases",
+        "Dialysis treatment",
+        "Chemotherapy/Radiotherapy"
+      ],
+      "dreadadDiseases": [
+        "Cancer",
+        "Kidney failure",
+        "Heart disease",
+        "Stroke",
+        "Major organ transplant"
+      ],
+      "documents": [
+        "OWWA membership",
+        "PhilHealth MDR",
+        "Medical certificate/diagnosis",
+        "Hospital bills/receipts"
+      ],
+      "howToApply": "File claim at OWWA Regional Office with complete medical documents.",
+      "icon": "heart-pulse",
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-death",
+      "name": "OWWA Death Benefit",
+      "agency": "OWWA",
+      "description": "For beneficiaries of an OFW who was an active OWWA member at death: ₱100,000 for natural death, ₱200,000 for accidental death, plus ₱20,000 burial benefit.",
+      "maxAmount": 200000,
+      "url": "https://owwa.gov.ph/programs-services/social-services-and-family-welfare/",
+      "eligibility": {
+        "requirements": [
+          "ofw_beneficiary",
+          "active_owwa"
+        ]
+      },
+      "amounts": [
+        {
+          "type": "Natural death",
+          "amount": "₱100,000"
+        },
+        {
+          "type": "Accidental death",
+          "amount": "₱200,000"
+        },
+        {
+          "type": "Burial benefit",
+          "amount": "₱20,000"
+        }
+      ],
+      "additionalBenefits": [
+        "Repatriation of remains",
+        "Burial assistance",
+        "Educational assistance for children"
+      ],
+      "documents": [
+        "Death certificate",
+        "OWWA membership proof",
+        "Beneficiary documents",
+        "Autopsy report (if accidental)"
+      ],
+      "howToApply": "File claim at OWWA Regional Office within 3 years of death.",
+      "icon": "flower-2",
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "owwa-disability",
+      "name": "OWWA Disability Benefit",
+      "agency": "OWWA",
+      "description": "For active OWWA members disabled by an accident: ₱2,500–₱25,000 for partial disability, ₱50,000–₱100,000 for total or permanent disability.",
+      "maxAmount": 100000,
+      "url": "https://owwa.gov.ph/programs-services/social-services-and-family-welfare/",
+      "eligibility": {
+        "requirements": [
+          "ofw",
+          "active_owwa",
+          "pwd"
+        ]
+      },
+      "amounts": [
+        {
+          "type": "Partial disability",
+          "amount": "₱2,500 – ₱25,000"
+        },
+        {
+          "type": "Total / permanent disability",
+          "amount": "₱50,000 – ₱100,000"
+        }
+      ],
+      "documents": [
+        "OWWA membership proof",
+        "Medical certificate of disability",
+        "Employer's incident report",
+        "Valid ID"
+      ],
+      "howToApply": "File claim at OWWA Regional Office with medical documents proving work-related disability.",
+      "icon": "accessibility",
+      "sources": [
+        "https://owwa.gov.ph/wp-content/uploads/2025/03/OWWA-Citizens-Charter_2025_1st-Edition_032825_DGBA.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "sss-retirement",
+      "name": "SSS Retirement Pension",
+      "agency": "SSS",
+      "description": "Monthly pension at age 60 (if no longer working) or 65, with at least 120 monthly contributions; fewer than 120 gets a lump sum. Pensions rise 10% a year in 2025–2027 under the SSS Pension Reform Program (2nd tranche June 2026).",
+      "maxAmount": null,
+      "monthlyBenefit": true,
+      "legalBasis": "Republic Act No. 11199 (Social Security Act of 2018)",
+      "url": "https://www.sss.gov.ph/retirement-benefit/",
+      "eligibility": {
+        "ageMin": 60,
+        "requirements": [
+          "sss_member",
+          "sss_120_contributions",
+          "unemployed"
+        ]
+      },
+      "pensionTypes": [
+        {
+          "type": "Regular Retirement",
+          "age": 60,
+          "contributions": "120+"
+        },
+        {
+          "type": "Technical Retirement",
+          "age": 60,
+          "contributions": "Less than 120"
+        }
+      ],
+      "documents": [
+        "SSS ID or E-1/E-6 form",
+        "Birth certificate (PSA)",
+        "Valid IDs",
+        "Proof of separation from employment"
+      ],
+      "howToApply": "File retirement claim at any SSS branch or through My.SSS online portal.",
+      "icon": "user-check",
+      "sources": [
+        "https://www.sss.gov.ph/retirement-benefit",
+        "https://www.sss.gov.ph/sss-expanded-relief-programs/",
+        "https://www.dof.gov.ph/bigger-pensions-and-better-member-loans-sss-translates-record-performance-to-stronger-member-benefits/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "sss-disability",
+      "name": "SSS Disability Benefit",
+      "agency": "SSS",
+      "description": "Monthly pension or lump sum for SSS members with partial or total permanent disability. Disability pensions also rise 10% a year in 2025–2027 under the Pension Reform Program.",
+      "maxAmount": 15000,
+      "monthlyBenefit": true,
+      "url": "https://www.sss.gov.ph/disability-benefit/",
+      "eligibility": {
+        "requirements": [
+          "sss_member",
+          "sss_36_contributions",
+          "pwd"
+        ]
+      },
+      "types": [
+        {
+          "type": "Total Permanent Disability",
+          "benefit": "Monthly pension"
+        },
+        {
+          "type": "Partial Permanent Disability",
+          "benefit": "Lump sum or pension"
+        }
+      ],
+      "documents": [
+        "SSS disability claim form",
+        "Medical certificate from SSS-accredited physician",
+        "Employment records",
+        "Valid IDs"
+      ],
+      "howToApply": "File disability claim at any SSS branch with medical documents.",
+      "icon": "accessibility",
+      "sources": [
+        "https://www.sss.gov.ph/sss-expanded-relief-programs/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "sss-sickness",
+      "name": "SSS Sickness Benefit",
+      "agency": "SSS",
+      "description": "90% of average daily salary credit for up to 120 days a year when sick or injured and unable to work for at least 4 days.",
+      "maxAmount": null,
+      "url": "https://www.sss.gov.ph/sickness-benefit/",
+      "eligibility": {
+        "requirements": [
+          "sss_member",
+          "sss_3_contributions",
+          "medical_need"
+        ]
+      },
+      "benefit": "90% of average daily salary credit",
+      "duration": "Up to 120 days per calendar year",
+      "documents": [
+        "SSS sickness notification",
+        "Medical certificate",
+        "Employer certification (if employed)",
+        "Confinement records (4+ days)"
+      ],
+      "howToApply": "Notify SSS within 5 days of sickness. File claim within 1 year.",
+      "icon": "heart-pulse",
+      "sources": [
+        "https://www.sss.gov.ph/sickness-benefit/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "sss-maternity",
+      "name": "SSS Maternity Benefit",
+      "agency": "SSS",
+      "description": "Maternity leave cash benefit for female SSS members. 105 days for normal delivery, 120 days for cesarean. Solo parents get additional 15 days.",
+      "maxAmount": null,
+      "legalBasis": "Republic Act No. 11210 (Expanded Maternity Leave Law)",
+      "url": "https://www.sss.gov.ph/maternity-benefit/",
+      "eligibility": {
+        "requirements": [
+          "sss_member",
+          "sss_3_contributions",
+          "pregnant",
+          "female"
+        ]
+      },
+      "leaveDays": [
+        {
+          "type": "Normal Delivery",
+          "days": 105
+        },
+        {
+          "type": "Cesarean Section",
+          "days": 120
+        },
+        {
+          "type": "Solo Parent Additional",
+          "days": 15
+        },
+        {
+          "type": "Miscarriage",
+          "days": 60
+        }
+      ],
+      "documents": [
+        "SSS maternity notification",
+        "Pregnancy test result",
+        "Delivery record/Birth certificate",
+        "Solo parent ID (if applicable)"
+      ],
+      "howToApply": "Notify SSS before delivery. File claim after giving birth.",
+      "icon": "baby",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.sss.gov.ph/maternity-benefit"
+      ]
+    },
+    {
+      "id": "sss-salary-loan",
+      "name": "SSS Salary Loan",
+      "agency": "SSS",
+      "description": "1-month salary loan at 8% a year for SSS members with 36 posted contributions, 6 of them in the last 12 months.",
+      "maxAmount": null,
+      "interestRate": "8% per annum",
+      "url": "https://www.sss.gov.ph/salary-loan/",
+      "eligibility": {
+        "requirements": [
+          "sss_member",
+          "sss_36_contributions",
+          "employed"
+        ]
+      },
+      "loanTypes": [
+        {
+          "type": "1-Month Loan",
+          "amount": "1 month average salary credit"
+        },
+        {
+          "type": "2-Month Loan",
+          "amount": "2 months average salary credit (36+ contributions)"
+        }
+      ],
+      "documents": [
+        "SSS loan application form",
+        "Valid IDs",
+        "Disbursement account (UMID, bank, e-wallet)"
+      ],
+      "howToApply": "Apply online through My.SSS portal or at any SSS branch.",
+      "icon": "wallet",
+      "sources": [
+        "https://www.sss.gov.ph/salary-loan"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "sss-unemployment",
+      "name": "SSS Unemployment Benefit",
+      "agency": "SSS",
+      "description": "Cash benefit for SSS members who are involuntarily separated from employment. Provides 50% of average monthly salary credit for up to 2 months.",
+      "maxAmount": null,
+      "legalBasis": "Republic Act No. 11199",
+      "url": "https://www.sss.gov.ph/unemployment-insurance/",
+      "eligibility": {
+        "requirements": [
+          "sss_member",
+          "sss_36_contributions",
+          "involuntarily_separated"
+        ]
+      },
+      "benefit": "50% of average monthly salary credit",
+      "duration": "Up to 2 months",
+      "qualifyingReasons": [
+        "Retrenchment",
+        "Redundancy",
+        "Closure of establishment",
+        "Installation of labor-saving devices"
+      ],
+      "documents": [
+        "SSS unemployment benefit claim form",
+        "Certificate of separation from employer",
+        "Valid IDs",
+        "Proof of job search (PESO registration)"
+      ],
+      "howToApply": "Register at PESO then file claim at SSS within 1 year of separation.",
+      "icon": "briefcase",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.sss.gov.ph/?p=1993"
+      ]
+    },
+    {
+      "id": "gsis-retirement",
+      "name": "GSIS Retirement Benefit",
+      "agency": "GSIS",
+      "description": "Retirement pension for government employees with at least 15 years of service. Options include lump sum, pension, or combination.",
+      "maxAmount": null,
+      "monthlyBenefit": true,
+      "legalBasis": "Republic Act No. 8291 (GSIS Act of 1997)",
+      "url": "https://www.gsis.gov.ph/active-members/benefits/retirement-benefits/",
+      "eligibility": {
+        "ageMin": 60,
+        "requirements": [
+          "gsis_member",
+          "government_employee",
+          "gsis_15_years"
+        ]
+      },
+      "retirementOptions": [
+        {
+          "type": "5-Year Lump Sum",
+          "benefit": "60 months pension + lifetime pension after"
+        },
+        {
+          "type": "Basic Monthly Pension",
+          "benefit": "Lifetime monthly pension"
+        },
+        {
+          "type": "Cash Payment",
+          "benefit": "18 times BMP if under 15 years service"
+        }
+      ],
+      "documents": [
+        "GSIS retirement application",
+        "Service record",
+        "Clearances from agency",
+        "Valid IDs",
+        "Birth certificate"
+      ],
+      "howToApply": "File retirement claim through employer agency or at GSIS branch.",
+      "icon": "user-check",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://ldr.senate.gov.ph/sites/default/files/2022-09/RA%208291.pdf"
+      ]
+    },
+    {
+      "id": "gsis-life-insurance",
+      "name": "GSIS Life Insurance",
+      "agency": "GSIS",
+      "description": "Compulsory life insurance for all GSIS members. Since July 13, 2026 the GSIS funeral benefit is ₱50,000.",
+      "maxAmount": null,
+      "url": "https://www.gsis.gov.ph/active-members/benefits/life-insurance/",
+      "eligibility": {
+        "requirements": [
+          "gsis_member",
+          "government_employee"
+        ]
+      },
+      "benefits": [
+        "Life insurance proceeds",
+        "Survivorship pension for spouse/children",
+        "Funeral benefit",
+        "Cash gift for deceased pensioner"
+      ],
+      "documents": [
+        "Death certificate",
+        "GSIS membership records",
+        "Beneficiary documents",
+        "Marriage certificate (for spouse)"
+      ],
+      "howToApply": "File claim at GSIS branch within 4 years of death.",
+      "icon": "shield-check",
+      "sources": [
+        "https://mb.com.ph/2026/07/13/gsis-hikes-funeral-benefit-to-50000"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "gsis-emergency-loan",
+      "name": "GSIS Emergency Loan",
+      "agency": "GSIS",
+      "description": "Calamity loan for GSIS members and pensioners in declared calamity areas: ₱20,000 for new borrowers or up to ₱40,000 if you have an existing emergency loan. 6% a year, 36 months. Apply via the GSIS Touch app.",
+      "maxAmount": 40000,
+      "interestRate": "6% per annum",
+      "url": "https://www.gsis.gov.ph/active-members/loans/emergency-loan-assistance/",
+      "eligibility": {
+        "requirements": [
+          "gsis_member",
+          "disaster_affected"
+        ]
+      },
+      "loanAmount": "₱20,000 (new) or up to ₱40,000 (with existing emergency loan)",
+      "paymentTerms": "Up to 36 monthly installments",
+      "documents": [
+        "GSIS loan application",
+        "Valid IDs",
+        "Latest payslip",
+        "Service record"
+      ],
+      "howToApply": "Apply through the GSIS Touch mobile app when GSIS opens the loan for your declared calamity area.",
+      "icon": "wallet",
+      "sources": [
+        "https://business.inquirer.net/?p=594717",
+        "https://mb.com.ph/2026/05/09/gsis-allots-26-billion-in-emergency-loans-for-calamity-victims"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "gsis-milestone",
+      "name": "GSIS Milestone Gift",
+      "agency": "GSIS",
+      "description": "Cash gift for GSIS pensioners reaching milestone ages. ₱20,000 at 90, ₱30,000 at 95, ₱50,000 at 100 years old.",
+      "maxAmount": 50000,
+      "url": "https://www.gsis.gov.ph/pensioners/",
+      "eligibility": {
+        "ageMin": 90,
+        "requirements": [
+          "gsis_pensioner",
+          "senior"
+        ]
+      },
+      "amounts": [
+        {
+          "age": 90,
+          "amount": "₱20,000"
+        },
+        {
+          "age": 95,
+          "amount": "₱30,000"
+        },
+        {
+          "age": 100,
+          "amount": "₱50,000"
+        }
+      ],
+      "documents": [
+        "GSIS pensioner ID",
+        "Birth certificate or proof of age",
+        "Valid ID"
+      ],
+      "howToApply": "Automatically processed by GSIS upon reaching milestone age. Verify records are updated.",
+      "icon": "gift",
+      "sources": [
+        "https://tribune.net.ph/2025/01/03/500k-gsis-pensioners-underpaid-in-2023"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pagibig-housing",
+      "name": "Pag-IBIG Housing Loan",
+      "agency": "Pag-IBIG",
+      "description": "Home loan of up to ₱10 million (raised May 2026) for purchase, construction or improvement, up to 30 years. Promo rates from 4.5% for applications received until Dec 31, 2026.",
+      "maxAmount": 10000000,
+      "interestRate": "From 4.5% promo (until Dec 31, 2026); regular rates from 5.75%",
+      "url": "https://www.pagibigfund.gov.ph/Availmentofnewloan.html",
+      "eligibility": {
+        "ageMax": 65,
+        "requirements": [
+          "pagibig_member",
+          "pagibig_24_contributions"
+        ]
+      },
+      "loanPurposes": [
+        "Purchase of lot",
+        "Purchase of residential unit",
+        "House construction",
+        "Home improvement/renovation",
+        "Refinancing of existing housing loan"
+      ],
+      "documents": [
+        "Pag-IBIG housing loan application",
+        "Valid IDs",
+        "Proof of income",
+        "Property documents (TCT/CCT)",
+        "Tax declarations"
+      ],
+      "howToApply": "Apply at Pag-IBIG branch or through accredited developers/banks.",
+      "icon": "home",
+      "sources": [
+        "https://mb.com.ph/2026/05/28/pag-ibig-fund-raises-housing-loan-limit-to-10m-to-serve-more-filipino-workers",
+        "https://business.inquirer.net/599916/pag-ibig-promo-rates-higher-loan-ceiling-help-lower-monthly-payments-amid-higher-lending-rates"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pagibig-affordable",
+      "name": "Pag-IBIG Socialized Housing Loan (Expanded 4PH)",
+      "agency": "Pag-IBIG",
+      "description": "3% interest for the first 5 years (extendable 5 more) on socialized homes under the Expanded Pambansang Pabahay para sa Pilipino (4PH). Price ceilings: ₱950,000 for house-and-lot of 27 m² and up, ₱1.8–2.0M for condos.",
+      "maxAmount": 950000,
+      "interestRate": "3% for the first 5 years (extendable)",
+      "url": "https://www.pagibigfund.gov.ph/SocHsgHome.html",
+      "eligibility": {
+        "incomeThreshold": 34686,
+        "requirements": [
+          "pagibig_member",
+          "pagibig_24_contributions",
+          "first_time_homebuyer",
+          "low_income"
+        ]
+      },
+      "features": [
+        "3% for 5 years, extendable 5 more",
+        "First 30,000 early-bird borrowers: 3% for 10 years",
+        "House-and-lot up to ₱950,000 (27 m²+)",
+        "Condominium up to ₱1.8M (₱2.0M in NCR/HUCs)"
+      ],
+      "documents": [
+        "Pag-IBIG housing loan application",
+        "Certificate of employment with income",
+        "Valid IDs",
+        "Marriage certificate (if married)"
+      ],
+      "howToApply": "Apply through Pag-IBIG branch or accredited socialized housing developers.",
+      "icon": "home",
+      "sources": [
+        "https://mb.com.ph/2026/01/07/pag-ibig-keeps-low-3-rate-as-higher-price-ceilings-lift-quality-of-socialized-homes"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pagibig-mp2",
+      "name": "Pag-IBIG MP2 Savings",
+      "agency": "Pag-IBIG",
+      "description": "Voluntary 5-year savings with tax-free dividends. The 2025 dividend rate was 7.12% (declared Feb 2026).",
+      "maxAmount": null,
+      "dividendRate": "6-7% annually (tax-free)",
+      "url": "https://www.pagibigfund.gov.ph/MP2Modified.html",
+      "eligibility": {
+        "requirements": [
+          "pagibig_member"
+        ]
+      },
+      "features": [
+        "Higher dividends than regular savings",
+        "Tax-free earnings",
+        "5-year maturity",
+        "Minimum ₱500 initial contribution",
+        "Can save up to ₱500,000 per year"
+      ],
+      "documents": [
+        "MP2 application form",
+        "Valid ID",
+        "Pag-IBIG MID number"
+      ],
+      "howToApply": "Apply at Pag-IBIG branch, through Virtual Pag-IBIG, or authorized payment partners.",
+      "icon": "piggy-bank",
+      "sources": [
+        "https://www.gmanetwork.com/news/topstories/nation/978147/pag-ibig-announces-record-64-34b-dividend-for-2025-regular-savings-earn-6-62-m-2-yields-7-12/story"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pagibig-calamity",
+      "name": "Pag-IBIG Calamity Loan",
+      "agency": "Pag-IBIG",
+      "description": "Emergency loan for Pag-IBIG members affected by natural disasters or calamities in declared calamity areas.",
+      "maxAmount": null,
+      "interestRate": "5.95% per annum",
+      "url": "https://www.pagibigfund.gov.ph/CalamityLoan.html",
+      "eligibility": {
+        "requirements": [
+          "pagibig_member",
+          "pagibig_24_contributions",
+          "disaster_affected"
+        ]
+      },
+      "loanAmount": "Up to 80% of total Pag-IBIG savings",
+      "features": [
+        "5.95% per annum",
+        "24 or 36 monthly installments",
+        "Grace period before first payment"
+      ],
+      "documents": [
+        "Calamity loan application",
+        "Valid ID",
+        "Proof of residence in calamity area",
+        "Barangay certificate of damage"
+      ],
+      "howToApply": "Apply at Pag-IBIG branch within 90 days of calamity declaration.",
+      "icon": "cloud-rain",
+      "sources": [
+        "https://mb.com.ph/2025/07/22/pag-ibig-fund-heeds-pbbms-call-mobilizes-calamity-loan-for-members-affected-by-typhoon-crising"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pagibig-mpl",
+      "name": "Pag-IBIG Multi-Purpose Loan",
+      "agency": "Pag-IBIG",
+      "description": "General purpose loan for any valid purpose - medical, education, home improvement, livelihood, or other needs. Up to 80% of savings.",
+      "maxAmount": null,
+      "interestRate": "10.5% per annum",
+      "url": "https://www.pagibigfund.gov.ph/MPL.html",
+      "eligibility": {
+        "requirements": [
+          "pagibig_member",
+          "pagibig_24_contributions"
+        ]
+      },
+      "loanAmount": "Up to 80% of total Pag-IBIG savings",
+      "paymentTerms": "24 or 36 monthly installments",
+      "documents": [
+        "MPL application form",
+        "Valid IDs",
+        "Proof of income",
+        "ATM card (for employed)"
+      ],
+      "howToApply": "Apply online through Virtual Pag-IBIG or at any Pag-IBIG branch.",
+      "icon": "wallet",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.pagibigfund.gov.ph/FAQ_MPL.html"
+      ]
+    },
+    {
+      "id": "dole-akap",
+      "name": "DOLE-AKAP (Displaced OFWs)",
+      "agency": "DOLE",
+      "description": "One-time cash aid for OFWs displaced by crises abroad or in the host country. The standard amount is ₱10,000; during crises DMW may also give US$200 cash aid.",
+      "maxAmount": 10000,
+      "url": "https://www.dole.gov.ph/abot-kamay-ang-pagtulong-akap/",
+      "eligibility": {
+        "requirements": [
+          "ofw",
+          "displaced_ofw"
+        ]
+      },
+      "qualifyingCrises": [
+        "War/armed conflict",
+        "Pandemic (COVID, MERS, etc.)",
+        "Economic crisis in host country",
+        "Natural disaster abroad",
+        "Policy changes affecting OFWs"
+      ],
+      "documents": [
+        "Valid passport",
+        "OFW ID or OEC",
+        "Proof of displacement",
+        "Repatriation documents",
+        "Sworn statement"
+      ],
+      "howToApply": "Apply at OWWA Regional Office or DOLE Regional Office upon return.",
+      "icon": "plane-landing",
+      "sources": [
+        "https://www.ptvnews.ph/?p=248572"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pcso-medical",
+      "name": "PCSO Medical Assistance",
+      "agency": "PCSO",
+      "description": "Medical help by guarantee letter sent directly to the hospital or pharmacy, for hospitalization, chemotherapy, dialysis, medicines and procedures. Amount is decided case by case.",
+      "maxAmount": null,
+      "url": "https://pcso-gov.ph/ProgramsAndServices/CAD/MedicalAccessProgram.html",
+      "eligibility": {
+        "requirements": [
+          "indigent",
+          "medical_need",
+          "hospitalized"
+        ]
+      },
+      "coverage": [
+        "Hospitalization",
+        "Chemotherapy",
+        "Dialysis",
+        "Radiation therapy",
+        "Laboratory procedures",
+        "Medicines"
+      ],
+      "documents": [
+        "PCSO application form",
+        "Medical abstract",
+        "Hospital bill/quotation",
+        "Social case study report",
+        "Barangay certificate of indigency",
+        "Valid IDs"
+      ],
+      "howToApply": "Apply at PCSO Main Office or through partner hospitals' medical social worker.",
+      "icon": "heart-pulse",
+      "sources": [
+        "https://pcso-gov.ph/ProgramsAndServices/CAD/MedicalAccessProgram.html"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "pnp-scholarship",
+      "name": "NAPOLCOM Scholarship (Children of Fallen/Disabled Police)",
+      "agency": "NAPOLCOM",
+      "description": "Scholarship from kinder to college for children of PNP personnel killed or permanently disabled in the line of duty. Resumed in 2025.",
+      "maxAmount": null,
+      "url": "https://www.napolcom.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "pnp_dependent"
+        ]
+      },
+      "coverage": [
+        "Tuition and fees",
+        "Books and supplies",
+        "Living allowance"
+      ],
+      "documents": [
+        "Death/disability certificate of PNP member",
+        "Proof of relationship",
+        "Certificate of enrollment",
+        "School ID"
+      ],
+      "howToApply": "Apply at the NAPOLCOM Regional Office (Region V) with proof of the parent's death or disability in the line of duty.",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://mb.com.ph/2025/06/03/from-kinder-to-college-na-scholarship-for-kids-of-fallen-permanently-disabled-cops-resumes"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "veterans-pension",
+      "name": "Veterans Pension",
+      "agency": "PVAO",
+      "description": "₱5,000 a month old-age pension for veterans aged 65+ or their surviving spouse; ₱20,000 a month for senior veterans of WWII, Korea and Vietnam under RA 11164.",
+      "maxAmount": 20000,
+      "monthlyBenefit": true,
+      "url": "https://pvao.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "veteran"
+        ]
+      },
+      "benefits": [
+        "Monthly base pension",
+        "Cost of living allowance (COLA)",
+        "Burial assistance",
+        "Hospitalization benefits"
+      ],
+      "documents": [
+        "Veterans ID",
+        "Military service records",
+        "Birth certificate",
+        "Valid IDs"
+      ],
+      "howToApply": "Apply at Philippine Veterans Affairs Office (PVAO).",
+      "icon": "medal",
+      "legalBasis": "Republic Act No. 11164",
+      "amounts": [
+        {
+          "type": "Old-age pension (65+) or surviving spouse",
+          "amount": "₱5,000/month"
+        },
+        {
+          "type": "Senior veterans (WWII, Korea, Vietnam)",
+          "amount": "₱20,000/month"
+        }
+      ],
+      "sources": [
+        "https://mirror.pia.gov.ph/news/2023/04/05/pvao-highlights-benefits-for-senior-post-war-veterans",
+        "https://legacy.senate.gov.ph/republic_acts/ra%2011164.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "sss-loanlite",
+      "name": "SSS LoanLite (Micro-loan)",
+      "agency": "SSS",
+      "description": "Small fast loan of ₱1,000–₱20,000 at 8% a year, payable in 15 to 90 days. For SSS members with at least 12 posted contributions; the full ₱20,000 needs 36.",
+      "maxAmount": 20000,
+      "interestRate": "8% per annum",
+      "url": "https://www.sss.gov.ph/",
+      "eligibility": {
+        "ageMin": 18,
+        "requirements": [
+          "sss_member",
+          "sss_12_contributions"
+        ]
+      },
+      "documents": [
+        "My.SSS account",
+        "Account with a partner bank (UnionDigital Bank)",
+        "Valid ID"
+      ],
+      "howToApply": "Apply in the UnionDigital Bank app (RCBC, Landbank and UnionBank to follow). No past-due SSS short-term loan allowed.",
+      "icon": "wallet",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.gmanetwork.com/news/money/economy/1004552/sss-loanlite-offers-p1k-to-p20k-loans-for-qualified-members-immediate-needs/story/"
+      ]
+    },
+    {
+      "id": "sss-emergency-loan",
+      "name": "SSS Emergency Loan",
+      "agency": "SSS",
+      "description": "Emergency loan of up to ₱20,000 at 7% a year with no service fee and a 6-month moratorium. Needs 18 posted contributions, 6 of them in the last 12 months.",
+      "maxAmount": 20000,
+      "interestRate": "7% per annum",
+      "url": "https://www.sss.gov.ph/sss-expanded-relief-programs/",
+      "eligibility": {
+        "requirements": [
+          "sss_member",
+          "sss_18_contributions"
+        ]
+      },
+      "documents": [
+        "My.SSS account",
+        "Valid ID",
+        "Disbursement account (bank or e-wallet)"
+      ],
+      "howToApply": "Apply online through My.SSS when SSS opens the loan window.",
+      "icon": "wallet",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.sss.gov.ph/sss-expanded-relief-programs/"
+      ]
+    },
+    {
+      "id": "sss-pension-loan",
+      "name": "SSS Pension Loan",
+      "agency": "SSS",
+      "description": "Loan for SSS retiree pensioners (up to ₱300,000) and survivor pensioners (up to ₱150,000), 3 to 12 times the monthly pension, at 10% a year, payable in 6–24 months.",
+      "maxAmount": 300000,
+      "interestRate": "10% per annum",
+      "url": "https://www.sss.gov.ph/new-pension-loan-retiree/",
+      "eligibility": {
+        "ageMin": 60,
+        "requirements": [
+          "sss_pensioner"
+        ]
+      },
+      "documents": [
+        "My.SSS account",
+        "Valid ID",
+        "Pension disbursement account"
+      ],
+      "howToApply": "Apply online through My.SSS or at an SSS branch. You must keep at least 40% of your monthly pension.",
+      "icon": "wallet",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.sss.gov.ph/new-pension-loan-retiree/"
+      ]
+    },
+    {
+      "id": "gsis-ginhawa-go",
+      "name": "GSIS Ginhawa Go Microloan",
+      "agency": "GSIS",
+      "description": "Microloan of ₱1,000–₱50,000 at 6% a year with loan redemption insurance, for active GSIS members. Apply in the GSIS Touch app.",
+      "maxAmount": 50000,
+      "interestRate": "6% per annum",
+      "url": "https://www.gsis.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "gsis_member",
+          "government_employee"
+        ]
+      },
+      "documents": [
+        "GSIS Touch account",
+        "eCard / UMID",
+        "Valid ID"
+      ],
+      "howToApply": "Apply through the GSIS Touch mobile app.",
+      "icon": "wallet",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://mb.com.ph/2026/02/19/govt-employees-can-now-borrow-up-to-50000-via-mobile-app"
+      ]
+    },
+    {
+      "id": "dmw-aksyon-fund",
+      "name": "DMW AKSYON Fund (Aid for Distressed OFWs)",
+      "agency": "DMW",
+      "description": "Cash aid for distressed OFWs or their families: ₱100,000 for death abroad (or within 1 year of return), ₱75,000 for severe illness, injury or displacement by war, ₱50,000 for job loss, abuse, trafficking or calamity. Also legal and medical help.",
+      "maxAmount": 100000,
+      "legalBasis": "DMW Department Order No. 5, s. 2024",
+      "url": "https://dmw.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "ofw_or_family",
+          "distressed_ofw"
+        ]
+      },
+      "amounts": [
+        {
+          "type": "Death abroad or within 1 year of return",
+          "amount": "₱100,000"
+        },
+        {
+          "type": "Severe illness/injury, displacement by war or unrest",
+          "amount": "₱75,000"
+        },
+        {
+          "type": "Job loss, employer bankruptcy, abuse, trafficking, calamity",
+          "amount": "₱50,000"
+        }
+      ],
+      "documents": [
+        "Passport",
+        "Visa or employment contract",
+        "Proof of relationship (for family)",
+        "Supporting documents of the incident"
+      ],
+      "howToApply": "File a Request for Assistance at the DMW Regional Office (Bicol) or the Migrant Workers Office abroad.",
+      "icon": "plane",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://newsinfo.inquirer.net/1973377/dmw-hikes-aid-to-distressed-ofws",
+        "https://tribune.net.ph/2026/01/12/owwa-gets-p12b-for-emergency-repatriation-in-2026"
+      ]
+    },
+    {
+      "id": "ofw-negosyo-fund",
+      "name": "OFW Negosyo Fund",
+      "agency": "DMW / DTI",
+      "description": "Business loan for returning OFWs from ₱30,000 up to ₱20 million, with no collateral up to ₱3 million. New businesses are welcome.",
+      "maxAmount": 20000000,
+      "url": "https://sbcorp.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "returning_ofw",
+          "needs_livelihood"
+        ]
+      },
+      "documents": [
+        "Proof of OFW status",
+        "Valid ID",
+        "Business plan"
+      ],
+      "howToApply": "Apply online through the Small Business Corporation (SB Corp) website.",
+      "icon": "briefcase",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://tribune.net.ph/2026/05/21/govt-rolls-out-ofw-loan-lifeline"
+      ]
+    },
+    {
+      "id": "zero-balance-billing",
+      "name": "Zero Balance Billing (Libreng Ospital sa Ward)",
+      "agency": "DOH / PhilHealth",
+      "description": "No bill to pay when admitted in basic or ward accommodation at DOH hospitals such as Bicol Medical Center in Naga. Covers room, doctors, labs, operating room and medicines. No interview or extra papers.",
+      "maxAmount": null,
+      "url": "https://doh.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "filipino"
+        ]
+      },
+      "documents": [
+        "Any valid ID",
+        "PhilHealth number (if available)"
+      ],
+      "howToApply": "Ask for basic/ward accommodation when admitted at a DOH hospital (e.g., Bicol Medical Center, Naga City).",
+      "icon": "heart-pulse",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.philstar.com/headlines/2025/07/29/2461521",
+        "https://newsinfo.inquirer.net/2090695"
+      ]
+    },
+    {
+      "id": "doh-maifip",
+      "name": "DOH MAIFIP (Medical Assistance for Indigent Patients)",
+      "agency": "DOH",
+      "description": "Medical and hospital bill assistance for poor patients and those who cannot afford their bills, assessed by the hospital's social worker. No politician's guarantee letter needed since 2026.",
+      "maxAmount": null,
+      "url": "https://doh.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "medical_need",
+          "financially_incapable"
+        ]
+      },
+      "documents": [
+        "Valid ID",
+        "Medical abstract or certificate",
+        "Statement of account / prescription",
+        "Barangay certificate of indigency (if available)"
+      ],
+      "howToApply": "Go to the Malasakit Center or Medical Social Service office of the hospital (e.g., Bicol Medical Center).",
+      "icon": "heart-pulse",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.philstar.com/business/2026/01/08/2499526"
+      ]
+    },
+    {
+      "id": "walang-gutom",
+      "name": "Walang Gutom Program (Food Stamps)",
+      "agency": "DSWD",
+      "description": "₱3,000 a month in food credits on an EBT card for food-poor households (around ₱9,000 monthly income or less). Households are identified by DSWD; you cannot apply directly.",
+      "maxAmount": 3000,
+      "monthlyBenefit": true,
+      "legalBasis": "Executive Order No. 44 (2023)",
+      "url": "https://www.dswd.gov.ph/",
+      "eligibility": {
+        "incomeThreshold": 9000,
+        "requirements": [
+          "food_poor",
+          "dswd_identified"
+        ]
+      },
+      "documents": [
+        "Valid ID",
+        "Household listed in DSWD assessment"
+      ],
+      "howToApply": "No direct application. DSWD selects households; make sure your family is listed when DSWD/barangay assessors visit.",
+      "icon": "utensils",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.adb.org/news/features/ending-hunger-philippines-one-household-time"
+      ]
+    },
+    {
+      "id": "benteng-bigas",
+      "name": "₱20/kg Rice (Benteng Bigas Meron Na)",
+      "agency": "DA",
+      "description": "Rice at ₱20 per kilo, up to 30 kg a month for seniors, PWDs, solo parents, 4Ps members, small farmers, fisherfolk and drivers; 10 kg for minimum-wage earners. Sold at Kadiwa and NFA sites.",
+      "maxAmount": null,
+      "url": "https://www.da.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "vulnerable_sector"
+        ]
+      },
+      "documents": [
+        "Senior/PWD/Solo Parent ID, 4Ps ID, RSBSA, or driver's license/franchise"
+      ],
+      "howToApply": "Buy at a Kadiwa outlet or participating LGU/NFA site and show your sector ID.",
+      "icon": "package",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.da.gov.ph/da-to-expand-p20-rice-program-targets-15m-households-by-end-2026/"
+      ]
+    },
+    {
+      "id": "tulong-dunong",
+      "name": "Tulong Dunong Program (TDP)",
+      "agency": "CHED",
+      "description": "₱7,500 per semester (₱15,000 per school year) for college students in a first undergraduate degree whose household income is ₱400,000 a year or less and who have no other national scholarship.",
+      "maxAmount": 15000,
+      "url": "https://ched.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "college_student",
+          "low_income"
+        ]
+      },
+      "documents": [
+        "Application form",
+        "Certificate of Registration",
+        "Barangay certificate of indigency"
+      ],
+      "howToApply": "Apply through your school's scholarship office or the CHED Regional Office V.",
+      "icon": "graduation-cap",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.gmanetwork.com/news/topstories/nation/969480/"
+      ]
+    },
+    {
+      "id": "tara-basa",
+      "name": "Tara, Basa! Tutoring Program",
+      "agency": "DSWD",
+      "description": "Paid tutoring work for 2nd–4th year college students from low-income families: minimum-wage pay for 20 tutoring sessions (about ₱9,600 in Bicol).",
+      "maxAmount": 9600,
+      "url": "https://www.dswd.gov.ph/tara-basa-tutoring-program/",
+      "eligibility": {
+        "requirements": [
+          "college_student",
+          "low_income"
+        ]
+      },
+      "documents": [
+        "Certificate of enrollment",
+        "School ID",
+        "Proof of low income (e.g., barangay certificate)"
+      ],
+      "howToApply": "Watch for the call for applicants from DSWD Field Office V or your school.",
+      "icon": "school",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://tribune.net.ph/2026/06/07/dswd-offers-cash-for-work-tutoring-program-for-college-students"
+      ]
+    },
+    {
+      "id": "rcef-rffa",
+      "name": "Rice Farmers Financial Assistance (RCEF-RFFA)",
+      "agency": "DA",
+      "description": "₱7,000 cash aid for rice farmers registered in RSBSA with 2 hectares or less of rice land.",
+      "maxAmount": 7000,
+      "legalBasis": "Republic Act No. 11203 (Rice Tariffication Law)",
+      "url": "https://rcef.da.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "rice_farmer",
+          "rsbsa_registered"
+        ]
+      },
+      "documents": [
+        "RSBSA registration",
+        "Valid ID"
+      ],
+      "howToApply": "Register in RSBSA through the City Agriculture Office; DA announces payout schedules.",
+      "icon": "package",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://rcef.da.gov.ph/rcef-rice-farmers-financial-assistance-rcef-rffa"
+      ]
+    },
+    {
+      "id": "student-fare-discount",
+      "name": "20% Student Fare Discount",
+      "agency": "LTFRB / DOTr",
+      "description": "20% off regular fares on jeeps, buses, trains, planes and boats every day, including weekends and holidays, for enrolled students (except graduate school).",
+      "maxAmount": null,
+      "legalBasis": "Republic Act No. 11314",
+      "url": "https://legacy.senate.gov.ph/republic_acts/ra%2011314.pdf",
+      "eligibility": {
+        "requirements": [
+          "student"
+        ]
+      },
+      "documents": [
+        "School ID or proof of enrollment"
+      ],
+      "howToApply": "Show your school ID when paying the fare.",
+      "icon": "car",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://legacy.senate.gov.ph/republic_acts/ra%2011314.pdf"
+      ]
+    },
+    {
+      "id": "naga-libreng-gamot",
+      "name": "Free Medicines (City Health Office Naga)",
+      "agency": "City Health Office - Naga",
+      "description": "Free prescribed medicines for Naga residents after a consultation at the City Health Office or a barangay health center. Free of charge.",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance",
+      "url": "https://www.naga.gov.ph",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "requirements": [
+          "naga_resident",
+          "indigent",
+          "medical_need"
+        ]
+      },
+      "coverage": [
+        "Free maintenance medicines (hypertension, diabetes)",
+        "Free antibiotics (with prescription)",
+        "Free vitamins",
+        "Priority service at health centers"
+      ],
+      "documents": [
+        "Doctor's prescription from CHO physician",
+        "Certificate of Indigency",
+        "Valid ID",
+        "Barangay Certificate"
+      ],
+      "howToApply": "Visit City Health Office at City Hall Complex or any Barangay Health Center.",
+      "contact": "City Health Office, Center for Health & Nutrition Bldg., City Hall Complex | (054) 205-2980 loc. 3270 | cho@naga.gov.ph",
+      "icon": "pill",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2022/06/Citizens-Charter-2022-5th-Edition.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-burial-assistance",
+      "name": "Burial Assistance (Naga City)",
+      "agency": "CSWDO Naga",
+      "description": "Burial help for the immediate family of a deceased Naga resident with limited means, under CSWDO's Assistance in Crisis Situations. Amount is assessed case by case (fixed ₱3,000 for registered PWDs).",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance",
+      "url": "https://www.naga.gov.ph",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "requirements": [
+          "naga_resident",
+          "indigent",
+          "death_in_family"
+        ]
+      },
+      "documents": [
+        "Death certificate",
+        "Funeral contract or bill",
+        "Barangay Certificate of Indigency",
+        "OSCA / PWD / Solo Parent ID (if any)",
+        "Affidavit of residency (if death occurred outside Naga)"
+      ],
+      "applicationPeriod": "Within 30 days of death",
+      "howToApply": "Apply at CSWDO Naga City Hall with complete documents.",
+      "contact": "CSWDO, Social Development Center Bldg., City Hall Complex | (054) 871-2050 / 205-2980 loc. 3040 | cswdo@naga.gov.ph",
+      "icon": "flower-2",
+      "sources": [
+        "https://www2.naga.gov.ph/ccgovernment-service/assistance-in-crisis-situations/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-livelihood",
+      "name": "Metro PESO Livelihood Loan (Naga City)",
+      "agency": "Metro PESO Naga",
+      "description": "Low-interest soft loan (1% a month) for Naga residents 18+ starting or growing a small business: sari-sari or buy-and-sell (3 months), agriculture (6 months), farm inputs (4 months). Needs a co-maker who is not immediate family.",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance",
+      "url": "https://www.naga.gov.ph",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "ageMin": 18,
+        "requirements": [
+          "naga_resident",
+          "needs_livelihood"
+        ]
+      },
+      "benefits": [
+        "Seed capital grant (₱5,000 - ₱15,000)",
+        "Free skills training",
+        "Business mentoring program",
+        "Market linkage assistance"
+      ],
+      "documents": [
+        "Valid ID",
+        "Barangay Certificate of Residency",
+        "Simple business plan",
+        "Co-maker (not immediate family) with valid ID"
+      ],
+      "applicationPeriod": "Year-round (subject to fund availability)",
+      "howToApply": "Apply at the Metro PESO / Enterprise Development Center, Naga City Hall. Bring a simple business plan and your co-maker.",
+      "icon": "briefcase",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2022/06/Citizens-Charter-2022-5th-Edition.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-educational-assistance",
+      "name": "Educational Assistance (Naga City)",
+      "agency": "CSWDO Naga",
+      "description": "Crisis educational help from CSWDO for indigent students, and semestral educational assistance from the city (Ord. 2022-109, up to ₱10,000).",
+      "maxAmount": 10000,
+      "legalBasis": "Naga City Ordinance",
+      "url": "https://www.naga.gov.ph",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "incomeThreshold": 15000,
+        "requirements": [
+          "naga_resident",
+          "student",
+          "indigent"
+        ]
+      },
+      "documents": [
+        "Barangay Certificate of Indigency",
+        "School assessment of fees",
+        "School ID",
+        "Voter's ID of parent/guardian"
+      ],
+      "applicationPeriod": "June - August (enrollment period)",
+      "howToApply": "Apply at CSWDO Naga during enrollment period. First come, first served basis.",
+      "contact": "CSWDO, Social Development Center Bldg., City Hall Complex | (054) 871-2050 / 205-2980 loc. 3040 | cswdo@naga.gov.ph",
+      "icon": "book-open",
+      "sources": [
+        "https://www2.naga.gov.ph/ccgovernment-service/assistance-in-crisis-situations/",
+        "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2025-069/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-solo-parent-benefits",
+      "name": "Solo Parent Benefits (Naga City)",
+      "agency": "CSWDO Naga",
+      "description": "₱1,000 a month cash subsidy for Naga solo parents earning minimum wage or less (₱8,690 and below) who get no other government cash subsidy, paid by ATM or e-wallet. Available 1 year after Solo Parent membership approval; also priority for livelihood and housing.",
+      "maxAmount": 1000,
+      "legalBasis": "Naga City Ordinance No. 2024-108 (Expanded Solo Parents Ordinance); Ord. 2026-022",
+      "url": "https://www.naga.gov.ph",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "incomeThreshold": 8690,
+        "requirements": [
+          "naga_resident",
+          "solo_parent"
+        ]
+      },
+      "benefits": [
+        "Solo Parent ID (valid for 1 year)",
+        "7-day parental leave (for employed)",
+        "Flexible work schedule request",
+        "Priority for livelihood assistance",
+        "Educational assistance for children",
+        "Discounts at partner establishments"
+      ],
+      "documents": [
+        "Solo Parent ID",
+        "Claim form",
+        "CSWDO social case study",
+        "Affidavit of no employment or ITR / proof of income"
+      ],
+      "howToApply": "Apply at CSWDO Naga for Solo Parent ID issuance.",
+      "contact": "Solo Parents Affairs Office / CSWDO, Social Development Center Bldg., City Hall Complex | (054) 871-2050 / 205-2980 loc. 3040 | cswdo@naga.gov.ph",
+      "icon": "user-check",
+      "monthlyBenefit": true,
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2024/10/Ordno-2024-108-Expanded-Solo-Parent-Ordinance.pdf",
+        "https://www2.naga.gov.ph/wp-content/uploads/2026/03/Ordno-2026-022-ATM-Social-pension-for-Indigent-Solo-Parents.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-pwd-assistive-device",
+      "name": "PWD Assistive Device Program (Naga)",
+      "agency": "PDAO Naga",
+      "description": "Wheelchairs, crutches, hearing aids and other assistive devices for indigent PWDs in Naga, plus medical and burial assistance through PDAO.",
+      "maxAmount": null,
+      "legalBasis": "Naga City PWD Code, Ordinance No. 2020-072",
+      "url": "https://www.naga.gov.ph",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "requirements": [
+          "naga_resident",
+          "pwd"
+        ]
+      },
+      "coverage": [
+        "Free wheelchairs",
+        "Free crutches and canes",
+        "Hearing aids",
+        "White canes for visually impaired",
+        "Prosthetics referral assistance"
+      ],
+      "documents": [
+        "Request letter to the City Mayor",
+        "CSWDO social case study",
+        "Barangay Certificate",
+        "PWD ID"
+      ],
+      "applicationPeriod": "Year-round (subject to availability)",
+      "howToApply": "Apply at PDAO Office in City Hall. Subject to assessment and availability.",
+      "contact": "(054) 871-2050 loc 321",
+      "icon": "accessibility",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2022/02/CC-5E-PDAO-Availing-of-Public-Assistance.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-calamity-assistance",
+      "name": "Emergency Shelter Assistance (Naga City)",
+      "agency": "CSWDO / CDRRMO Naga",
+      "description": "Help for Naga families whose homes were damaged by fire, demolition or typhoon, through CSWDO. Amount is assessed case by case. Big disaster payouts (e.g., after Typhoon Kristine) come from DSWD.",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance",
+      "url": "https://www.naga.gov.ph",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "requirements": [
+          "naga_resident",
+          "calamity_victim"
+        ]
+      },
+      "coverage": [
+        "Relief goods (food packs)",
+        "Emergency shelter materials",
+        "Financial assistance for rehabilitation",
+        "Evacuation center support"
+      ],
+      "documents": [
+        "Barangay Certification of affected family",
+        "BFP certification (for fire)",
+        "Valid ID"
+      ],
+      "howToApply": "Coordinate with Barangay officials immediately after calamity. CDRRMO will assess and provide assistance.",
+      "contact": "CSWDO, Social Development Center Bldg., City Hall Complex | (054) 871-2050 / 205-2980 loc. 3040 | cswdo@naga.gov.ph",
+      "icon": "cloud-rain",
+      "sources": [
+        "https://www2.naga.gov.ph/ccgovernment-service/assistance-in-crisis-situations/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-ntsp",
+      "name": "Naga's Tertiary Scholarship Program (NTSP)",
+      "agency": "ESSO Naga City",
+      "description": "City college scholarship for Naga residents aged 25 or below with good grades (HS average 80%+ or NSAT 75th percentile; college GWA 2.5 or better), whose parents earn about ₱180,000–₱220,000 a year or less. Up to ₱18,000 per semester. Exam and interview; repay over 5 years once employed (breadwinners exempt).",
+      "maxAmount": 18000,
+      "monthlyBenefit": true,
+      "legalBasis": "Ord. 2010-063 as amended by Ord. 2013-010 (Education Code, Ord. 2015-012)",
+      "url": "https://www2.naga.gov.ph/nagas-tertiary-scholarship-program-ntsp/",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "ageMax": 25,
+        "requirements": [
+          "naga_resident",
+          "student",
+          "low_income"
+        ]
+      },
+      "benefits": [
+        "Full tuition coverage",
+        "Monthly allowance",
+        "Book allowance",
+        "Deferred payment (pay after employment)",
+        "5-year staggered repayment",
+        "Repayment exemption for breadwinners supporting siblings"
+      ],
+      "documents": [
+        "Application form",
+        "PSA birth certificate",
+        "Report card / transcript",
+        "Parents' proof of income (ITR or certificate of no income)",
+        "Barangay Certificate of Residency",
+        "2x2 ID photo"
+      ],
+      "applicationPeriod": "March - May (annual)",
+      "howToApply": "Apply at Education and Scholarship Office (ESSO), G/F Youth Center, Civic Center Compound, Taal Ave., Dayangdang, Naga City.",
+      "contact": "Education, Scholarships and Sports Office (ESSO) | Tel: 881-9252 | esso@naga.gov.ph",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://www2.naga.gov.ph/?p=1179",
+        "https://www2.naga.gov.ph/wp-content/uploads/2022/06/CC-5E-ESSO-Applying-for-the-Nagas-Tertiary-Scholarship-Program-NTSP.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-sanggawadan",
+      "name": "Sanggawadan Program (Support for Indigent Schoolchildren)",
+      "agency": "CSWDO Naga",
+      "description": "For poor families (income ₱9,140/month or less, at least 3 children) with a child in public school from kinder to Senior High: free school fees, monthly rice subsidy, free hospitalization in government hospitals in Naga, burial aid and livelihood help. Parent must be a registered Naga voter.",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance No. 2016-043",
+      "url": "https://www2.naga.gov.ph/",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "incomeThreshold": 9140,
+        "requirements": [
+          "naga_resident",
+          "poor_household",
+          "child_in_public_school",
+          "naga_voter"
+        ]
+      },
+      "benefits": [
+        "Regular supply of well-milled rice",
+        "Home delivery for qualified beneficiaries",
+        "Priority for senior citizens and PWDs"
+      ],
+      "documents": [
+        "Barangay Certificate of Indigency",
+        "Child's school enrollment (public school)",
+        "Parent's voter's certification",
+        "List of household members"
+      ],
+      "applicationPeriod": "Year-round enrollment",
+      "howToApply": "Apply at CSWDO Naga City Hall or through your Barangay Captain.",
+      "contact": "(054) 871-2050 loc 318",
+      "icon": "package",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2021/07/CC-4E-CSWDO-Availing-the-SANGGAWADAN-Program.pdf",
+        "https://www2.naga.gov.ph/lgu-naga-to-provide-rice-school-supplies-to-2475-kids/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-vawc-support",
+      "name": "Bantay Familia Protection Center (VAWC)",
+      "agency": "CSWDO Naga",
+      "description": "Crisis and protection center under CSWDO for women and children survivors of violence: medical and medico-legal help, police assistance, legal and psychological services, safe shelter and case management.",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance No. 2024-023; RA 9262",
+      "url": "https://www2.naga.gov.ph/",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "requirements": [
+          "naga_resident",
+          "vawc_victim"
+        ]
+      },
+      "services": [
+        "24/7 Crisis hotline",
+        "Emergency shelter (Haven for Women)",
+        "Psychosocial counseling",
+        "Legal assistance and court accompaniment",
+        "Medical assistance referral",
+        "Livelihood and skills training",
+        "Reintegration support"
+      ],
+      "documents": [
+        "Barangay Protection Order (BPO) if available",
+        "Police report (if applicable)",
+        "Medical certificate (if applicable)",
+        "Valid ID"
+      ],
+      "applicationPeriod": "24/7 availability for emergencies",
+      "howToApply": "Contact CSWDO or Women's Desk at any Barangay. Emergency cases accepted without documents initially.",
+      "contact": "CSWDO Hotline: (054) 871-2050 loc 318 | PNP Women's Desk: 166",
+      "icon": "shield",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2024/03/Ordno-2024-023-NC-Bantay-Familia-Protection-Center.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-osca-senior-citizen",
+      "name": "Senior Citizen ID & Benefits (OSCA Naga)",
+      "agency": "OSCA Naga City",
+      "description": "Senior Citizen ID for Naga residents 60+ (at least 1 year in Naga, registered Naga voter; bedridden seniors exempt). City benefits include 10 kg rice a month for the most indigent seniors, grocery packs at Peñafrancia and Christmas, and ₱1,000 death assistance.",
+      "maxAmount": null,
+      "legalBasis": "RA 9994; Naga City Ord. 2022-049 (Revised Consolidated Senior Citizens Ordinance), Ord. 2018-053",
+      "url": "https://www2.naga.gov.ph/services-for-seniors-pwds-solo-parents/",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "ageMin": 60,
+        "requirements": [
+          "naga_resident",
+          "senior",
+          "naga_voter"
+        ]
+      },
+      "benefits": [
+        "Free Senior Citizen ID (first time)",
+        "Free ID replacement for indigent seniors",
+        "Purchase booklets for discount tracking",
+        "20% discount + VAT exemption on medicines",
+        "20% discount on medical/dental services",
+        "20% discount on transportation, hotels, restaurants",
+        "5% discount on utilities (water, electricity)",
+        "Priority lanes at government offices and establishments"
+      ],
+      "documents": [
+        "Birth Certificate or Baptismal Certificate",
+        "Voter's ID / Voter's Certificate / COMELEC Registration",
+        "Barangay Certificate of Residency",
+        "3 pcs 2x2 identical photos",
+        "Authorization letter if applying through representative"
+      ],
+      "notes": [
+        "Must be registered voter of Naga City (except bedridden seniors per Ordinance 2018-053)",
+        "Indigent seniors certified by CSWDO get free replacement ID and booklets"
+      ],
+      "howToApply": "Apply at OSCA Office, Senior Citizens Center Bldg., City Hall Complex, J. Miranda Ave., Concepcion Pequeña, Naga City.",
+      "contact": "OSCA, Senior Citizens Center Bldg., City Hall Complex | 205-2980 loc. 3170 | osca@naga.gov.ph",
+      "icon": "users",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2022/06/Citizens-Charter-2022-5th-Edition.pdf",
+        "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2022-049/"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "id": "naga-social-pension-local",
+      "name": "City Social Pension for Indigent Seniors (Naga)",
+      "agency": "OSCA / CSWDO Naga",
+      "description": "₱500 a month from city funds for indigent Naga seniors (frail, sick or disabled, with no pension, regular income or family support), plus PhilHealth coverage and at least ₱2,000 death benefit. Ask CSWDO whether it is given on top of the DSWD social pension.",
+      "maxAmount": 500,
+      "monthlyBenefit": true,
+      "legalBasis": "Naga City Ordinance No. 2024-118",
+      "url": "https://www2.naga.gov.ph/",
+      "isLocal": true,
+      "locality": "Naga City",
+      "eligibility": {
+        "ageMin": 60,
+        "incomeThreshold": 10000,
+        "requirements": [
+          "naga_resident",
+          "senior",
+          "indigent"
+        ]
+      },
+      "benefits": [
+        "Monthly cash supplement (on top of DSWD pension)",
+        "Priority in city programs and assistance",
+        "Free medical check-ups at City Health Office"
+      ],
+      "documents": [
+        "Senior Citizen ID",
+        "DSWD Social Pension ID/Certificate",
+        "Barangay Certificate of Indigency",
+        "Valid ID"
+      ],
+      "howToApply": "Apply at CSWDO or OSCA Naga. Eligibility follows DSWD social pension criteria.",
+      "contact": "OSCA: 205-2980 loc 3170 | CSWDO: (054) 871-2050 loc 318",
+      "icon": "hand-coins",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2024/10/Ordno-2024-118-Social-Pension-Fund-for-Senior-Citizens.pdf"
+      ],
+      "lastVerified": "2026-12"
+    },
+    {
+      "isLocal": true,
+      "locality": "Naga City",
+      "lastVerified": "2026-12",
+      "id": "naga-balik-eskwela",
+      "name": "Balik Eskwela Program (Naga City)",
+      "agency": "ESSO Naga City",
+      "description": "For Naga youth who stopped college or tech-voc for 2+ semesters because of unpaid fees: a bridge loan of up to ₱40,000 paid to the school (0% interest until 2 years after graduation), a re-entry grant of up to ₱10,000, and semestral aid. Applications June 1 – October 31 every year.",
+      "maxAmount": 50000,
+      "legalBasis": "Naga City Ordinance No. 2025-069",
+      "url": "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2025-069/",
+      "eligibility": {
+        "ageMax": 25,
+        "requirements": [
+          "naga_resident_3_years",
+          "single",
+          "out_of_school_unpaid_fees",
+          "indigent"
+        ]
+      },
+      "documents": [
+        "Proof of Naga residency (3+ years)",
+        "Barangay Certificate of Indigency or Listahanan record",
+        "School records showing unpaid fees",
+        "Last semester grades (no failing grade)",
+        "Good moral certificate"
+      ],
+      "howToApply": "Apply at the Education, Scholarships and Sports Office (ESSO), Youth Center, Civic Center Compound, Taal Ave., between June 1 and October 31.",
+      "contact": "ESSO | Tel: 881-9252 | esso@naga.gov.ph",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2025-069/"
+      ]
+    },
+    {
+      "isLocal": true,
+      "locality": "Naga City",
+      "lastVerified": "2026-12",
+      "id": "naga-doktor-para-sa-naga",
+      "name": "Doktor para sa Naga Medical Scholarship",
+      "agency": "ESSO Naga City",
+      "description": "Full medical school tuition and fees plus ₱5,000 a month allowance for Naga-born residents who finished a pre-med degree (GWA 2.25 or better) and whose parents earn ₱1,000,000 a year or less. 5 years of return service to the city.",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance No. 2023-052",
+      "url": "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2023-052/",
+      "eligibility": {
+        "requirements": [
+          "naga_born_resident",
+          "naga_voter",
+          "premed_graduate"
+        ]
+      },
+      "documents": [
+        "PSA birth certificate (born in Naga)",
+        "Voter's certification",
+        "Transcript of records (pre-med)",
+        "Parents' proof of income"
+      ],
+      "howToApply": "Apply at ESSO Naga; passing the panel interview is required.",
+      "contact": "ESSO | Tel: 881-9252 | esso@naga.gov.ph",
+      "icon": "graduation-cap",
+      "sources": [
+        "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2023-052/"
+      ]
+    },
+    {
+      "isLocal": true,
+      "locality": "Naga City",
+      "lastVerified": "2026-12",
+      "id": "naga-near-centenarian",
+      "name": "Near-Centenarian Cash Gift (Naga City)",
+      "agency": "OSCA Naga City",
+      "description": "₱10,000 cash gift from the city on the 96th, 97th, 98th and 99th birthdays, for OSCA-registered seniors living in Naga for at least 5 years. Also a ₱1,000 monthly health-food supplement from age 96.",
+      "maxAmount": 10000,
+      "legalBasis": "Naga City Ordinance No. 2025-054 (effective Jan 1, 2026); Ord. 2019-088",
+      "url": "https://www2.naga.gov.ph/wp-content/uploads/2025/08/Ordno-2025-054-Near-Centenarian-Incentive-Ordinance_Senior-Citizens-1.pdf",
+      "eligibility": {
+        "ageMin": 95,
+        "requirements": [
+          "naga_resident_5_years",
+          "osca_registered"
+        ]
+      },
+      "documents": [
+        "OSCA ID",
+        "PSA birth certificate"
+      ],
+      "howToApply": "Submit documents to OSCA Naga before the birthday.",
+      "contact": "OSCA | 205-2980 loc. 3170 | osca@naga.gov.ph",
+      "icon": "gift",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2025/08/Ordno-2025-054-Near-Centenarian-Incentive-Ordinance_Senior-Citizens-1.pdf",
+        "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2019-088/"
+      ]
+    },
+    {
+      "isLocal": true,
+      "locality": "Naga City",
+      "lastVerified": "2026-12",
+      "id": "naga-centenarian",
+      "name": "City Centenarian Incentive (Naga City)",
+      "agency": "OSCA Naga City",
+      "description": "₱100,000 from the city at age 100, on top of the national ₱100,000 centenarian gift, for Naga residents of at least 10 years. Submit documents before September 1 for October's Centenarians Day.",
+      "maxAmount": 100000,
+      "legalBasis": "Naga City Ordinance No. 2017-052, as amended by Ord. 2019-088 and 2022-049",
+      "url": "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2019-088/",
+      "eligibility": {
+        "ageMin": 99,
+        "requirements": [
+          "naga_resident_10_years",
+          "osca_registered"
+        ]
+      },
+      "documents": [
+        "OSCA ID",
+        "PSA birth certificate",
+        "Proof of 10 years residency in Naga"
+      ],
+      "howToApply": "Submit documents to OSCA Naga before September 1.",
+      "contact": "OSCA | 205-2980 loc. 3170 | osca@naga.gov.ph",
+      "icon": "gift",
+      "sources": [
+        "https://www2.naga.gov.ph/sp_ordinances/ordinance-no-2019-088/"
+      ]
+    },
+    {
+      "isLocal": true,
+      "locality": "Naga City",
+      "lastVerified": "2026-12",
+      "id": "naga-pwd-code-benefits",
+      "name": "Naga City PWD Benefits (PWD Code)",
+      "agency": "PDAO Naga",
+      "description": "City benefits for PWDs with an ePWD ID: ₱500/month food allowance for indigent bedridden or abandoned PWDs, free confinement, medicines and labs at Naga City General Hospital for indigent PWDs and their children, ₱500/month school transport for PWD students, and reserved NTSP scholarship slots.",
+      "maxAmount": null,
+      "legalBasis": "Naga City Ordinance No. 2020-072 (PWD Code)",
+      "url": "https://www2.naga.gov.ph/?p=94102",
+      "eligibility": {
+        "requirements": [
+          "naga_resident",
+          "naga_voter",
+          "pwd"
+        ]
+      },
+      "documents": [
+        "ePWD ID",
+        "Barangay Certificate of Residency",
+        "Voter's certification (PWD or parent/next of kin)",
+        "Certificate of Indigency (for indigent benefits)"
+      ],
+      "howToApply": "Apply at the Persons with Disability Affairs Office (PDAO), Naga City Hall.",
+      "icon": "accessibility",
+      "sources": [
+        "https://www2.naga.gov.ph/?p=94102",
+        "https://www2.naga.gov.ph/wp-content/uploads/2025/07/ord2020-072.pdf"
+      ]
+    },
+    {
+      "isLocal": true,
+      "locality": "Naga City",
+      "lastVerified": "2026-12",
+      "id": "naga-kaantabay-housing",
+      "name": "Kaantabay sa Kauswagan Homelot Program",
+      "agency": "Housing & Settlements Office Naga",
+      "description": "Homelots for landless urban-poor Naga families earning below ₱15,000 a month, paid by affordable amortization to the city. The city also helps families join CMP and 4PH housing projects.",
+      "maxAmount": null,
+      "url": "https://www2.naga.gov.ph/naga-housing-drive-gains-ground-puts-716-families-on-path-to-land-ownership/",
+      "eligibility": {
+        "incomeThreshold": 15000,
+        "requirements": [
+          "naga_resident",
+          "landless",
+          "urban_poor"
+        ]
+      },
+      "documents": [
+        "Application form",
+        "Barangay Certificate of Residency (both spouses)",
+        "Voter's ID",
+        "Certificate of membership in an urban-poor association",
+        "City Assessor certification of no property"
+      ],
+      "howToApply": "Apply at the Housing and Settlements Development Office, Naga City Hall.",
+      "icon": "home",
+      "sources": [
+        "https://www2.naga.gov.ph/wp-content/uploads/2022/06/Citizens-Charter-2022-5th-Edition.pdf",
+        "https://www2.naga.gov.ph/naga-housing-drive-gains-ground-puts-716-families-on-path-to-land-ownership/"
+      ]
+    },
+    {
+      "isLocal": true,
+      "locality": "Naga City",
+      "lastVerified": "2026-12",
+      "id": "naga-yep",
+      "name": "Naga City Youth Employment Program (YEP)",
+      "agency": "Metro PESO Naga",
+      "description": "Short-term paid work for Naga youth: incoming Grade 12, college (non-graduating) and tech-voc students, PWD students or children of PWDs, out-of-school youth and dependents of displaced workers. Opens once a year (Feb–Mar in 2026).",
+      "maxAmount": null,
+      "url": "https://www2.naga.gov.ph/youth-employment-program-now-accepting-applications/",
+      "eligibility": {
+        "ageMin": 15,
+        "ageMax": 30,
+        "requirements": [
+          "naga_resident",
+          "student_or_osy"
+        ]
+      },
+      "documents": [
+        "Application form",
+        "School ID or certificate of enrollment (or OSY certification)",
+        "Barangay Certificate of Residency",
+        "PSA birth certificate"
+      ],
+      "howToApply": "Get the form from Metro PESO Naga when the yearly call opens (announced on naga.gov.ph and the city's Facebook page).",
+      "icon": "briefcase",
+      "sources": [
+        "https://www2.naga.gov.ph/youth-employment-program-now-accepting-applications/"
+      ]
+    },
+    {
+      "id": "camsur-scholarship",
+      "name": "CamSur Provincial Scholarship (Ka Fuerte Educational Assistance)",
+      "agency": "Provincial Government of Camarines Sur",
+      "description": "Provincial scholarship for high school, college and master's students: the grant matches the school's tuition and assessment, or ₱5,000 for students in tuition-free schools. Confirm with the Provincial Scholarship Office whether Naga City residents can apply.",
+      "maxAmount": null,
+      "isLocal": true,
+      "locality": "Camarines Sur",
+      "url": "https://www.camarinessur.gov.ph/",
+      "eligibility": {
+        "requirements": [
+          "camsur_resident",
+          "student"
+        ]
+      },
+      "documents": [
+        "Certificate of enrollment / registration",
+        "School assessment of fees",
+        "Report card / grades",
+        "Barangay Certificate of Residency"
+      ],
+      "howToApply": "Apply at the Provincial Scholarship Office, Provincial Capitol, Pili, Camarines Sur.",
+      "contact": "(054) 477-7000 / 881-2888",
+      "icon": "graduation-cap",
+      "lastVerified": "2026-12",
+      "sources": [
+        "https://www.camarinessur.gov.ph/latest-pr/184"
+      ]
+    }
+  ]
+}
