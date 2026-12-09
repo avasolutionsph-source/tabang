@@ -8,6 +8,7 @@ import QRCode from 'qrcode';
 import { Download, Printer, Share2, Loader2 } from 'lucide-react';
 import AvaLogo from './AvaLogo';
 import { BrandMark } from './BrandLogo';
+import { track } from '../utils/track';
 
 const MONTHS = ['Enero', 'Pebrero', 'Marso', 'Abril', 'Mayo', 'Hunyo', 'Hulyo', 'Agosto', 'Setyembre', 'Oktubre', 'Nobyembre', 'Disyembre'];
 const formatDate = (d) => `${MONTHS[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
@@ -121,6 +122,7 @@ const SaveResults = ({ results }) => {
       if (canShareFiles && navigator.canShare({ files: [file] })) {
         try {
           await navigator.share({ files: [file], title: 'Resulta ko sa Tabang' });
+          track('save_image');
           setNote('Na-share na. Puwede mo itong i-save sa Gallery o ipadala sa Messenger.');
           return;
         } catch (err) {
@@ -135,6 +137,7 @@ const SaveResults = ({ results }) => {
       a.click();
       a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 2000);
+      track('save_image');
       setNote('Na-download ang larawan. Hanapin sa Downloads o Gallery.');
     } catch {
       setNote('Hindi nagawa ang larawan. Subukan ang "I-print / PDF" sa ibaba.');
@@ -164,7 +167,10 @@ const SaveResults = ({ results }) => {
           {busy ? 'Ginagawa...' : 'I-save bilang larawan'}
         </button>
         <button
-          onClick={() => window.print()}
+          onClick={() => {
+            track('save_pdf');
+            window.print();
+          }}
           className="flex items-center justify-center gap-2 px-4 py-3.5 bg-white border border-line text-foreground font-semibold rounded-xl hover:border-primary-200 active:scale-[0.98] transition"
         >
           <Printer className="w-5 h-5" />

@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import '@fontsource-variable/inter'
 import './index.css'
 import App from './App.jsx'
+import { track, trackVisit } from './utils/track'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -17,6 +18,10 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     navigator.serviceWorker.register('/sw.js').catch(() => {});
   });
 }
+
+// Anonymous visit count (not for the owner's own /stats page).
+if (!location.pathname.startsWith('/stats')) trackVisit()
+window.addEventListener('appinstalled', () => track('install'))
 
 // Keep the browser's install prompt so the Home screen can offer "I-install".
 window.addEventListener('beforeinstallprompt', (e) => {

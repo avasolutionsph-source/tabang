@@ -1,7 +1,7 @@
 // Tabang service worker: makes the app open offline once visited.
 // Pages: network first, falling back to the cached app shell.
 // Files (JS, CSS, images, fonts): served from cache, refreshed in the background.
-const CACHE = 'tabang-v7';
+const CACHE = 'tabang-v8';
 const SHELL = [
   '/',
   '/index.html',
@@ -29,6 +29,8 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   // Same-origin only: the app loads nothing from other sites.
   if (url.origin !== self.location.origin) return;
+  // Live data (usage counts, stats) is never cached.
+  if (url.pathname.startsWith('/api/')) return;
 
   if (request.mode === 'navigate') {
     event.respondWith(

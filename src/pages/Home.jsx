@@ -1,11 +1,12 @@
 import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import benefitsData from '../data/benefits.json';
 import InstallApp from '../components/InstallApp';
 import AvaLogo from '../components/AvaLogo';
 import BrandLogo from '../components/BrandLogo';
 import ColorBar from '../components/ColorBar';
+import { track } from '../utils/track';
 import {
   ArrowRight, ArrowUpRight, ShieldCheck, RotateCcw, ListChecks, Info, Facebook, Check, HeartHandshake, GraduationCap, Stethoscope, Briefcase, Plane, Shield, Accessibility, Users,
 } from 'lucide-react';
@@ -161,6 +162,7 @@ const Home = () => {
 
   const startFresh = () => {
     wipeSaved();
+    track('check_start');
     navigate('/check');
   };
 
@@ -272,7 +274,9 @@ const Home = () => {
               <ShieldCheck className="w-5 h-5 text-primary-500" />
               <p className="mt-3 font-semibold">Sa phone mo lang naka-save</p>
               <p className="mt-1 text-sm text-muted leading-relaxed">
-                Walang account, at walang ipinapadalang sagot kahit saan.
+                Walang account, at walang ipinapadalang sagot kahit saan. Bilang lang ng bumisita ang naitatala, walang
+                pangalan.{' '}
+                <Link to="/privacy" className="text-primary-600 underline underline-offset-2 decoration-primary-200">Privacy</Link>
               </p>
               {(hasResults || hasDraft) && (
                 <button
@@ -325,6 +329,10 @@ const Home = () => {
         <p className="max-w-5xl mx-auto px-5 pb-8 text-xs text-muted leading-relaxed">
           © {new Date().getFullYear()} AVA Solutions PH · Ang impormasyon ay mula sa mga opisyal na pinagkunan na nakalista sa
           bawat benepisyo.
+          <span className="block mt-2 space-x-4">
+            <Link to="/privacy" className="hover:text-primary-600 underline underline-offset-2">Patakaran sa Privacy</Link>
+            <Link to="/terms" className="hover:text-primary-600 underline underline-offset-2">Mga Tuntunin ng Paggamit</Link>
+          </span>
         </p>
       </footer>
     </div>

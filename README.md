@@ -21,8 +21,11 @@ npm run preview  # subukan ang build (may CSP)
 
 ## Paano ito gumagana
 
-- **Walang backend, walang login.** Sa `localStorage` lang ng device naka-save ang
-  sagot at resulta, at puwedeng burahin sa home ("Burahin ang mga sagot ko").
+- **Walang login.** Sa `localStorage` lang ng device naka-save ang sagot at
+  resulta, at puwedeng burahin sa home ("Burahin ang mga sagot ko").
+- **Bilang ng gumamit:** anonymous na bilang (walang IP, sagot o cookie) sa
+  Netlify Functions + Blobs. Makikita sa `/stats` gamit ang `STATS_PASSWORD`
+  na naka-set sa Netlify Environment variables.
 - **Data:** `src/data/benefits.json`, 81 programa na may `sources` at `lastVerified`.
 - **Eligibility rules:** `checkBenefitEligibility` sa `src/pages/EligibilityChecker.jsx`.
 - **I-save ang resulta:** PNG (share/download) o I-print / PDF, ginagawa sa device.
@@ -33,6 +36,8 @@ npm run preview  # subukan ang build (may CSP)
 - `/` home
 - `/check` ang 4 na hakbang at ang resulta
 - `/benefits/:id` detalye ng isang benepisyo
+- `/privacy`, `/terms` Patakaran sa Privacy at Mga Tuntunin
+- `/stats` bilang ng gumamit (may password, para sa may-ari)
 
 ## Seguridad
 

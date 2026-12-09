@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import benefitsData from '../data/benefits.json';
 import ResultsView from '../components/ResultsView';
+import { track } from '../utils/track';
 import { QUICK_STEPS, StepAboutYou, StepWork, StepFamily, StepNeeds } from '../components/QuickSteps';
 
 // Auto-save key for localStorage
@@ -20,7 +21,9 @@ const EligibilityChecker = () => {
   const [step, setStep] = useState(() => {
     const savedStep = localStorage.getItem(DRAFT_STEP_KEY);
     const saved = savedStep ? parseInt(savedStep, 10) : 1;
-    return saved === 8 || (saved >= 1 && saved <= QUICK_STEPS.length) ? saved : 1;
+    // The results step (8) only makes sense if results are actually saved.
+    if (saved === 8) return localStorage.getItem(RESULTS_STORAGE_KEY) ? 8 : 1;
+    return saved >= 1 && saved <= QUICK_STEPS.length ? saved : 1;
   });
 
   // State for showing the draft recovery prompt
@@ -37,7 +40,9 @@ const EligibilityChecker = () => {
       return false;
     }
   });
-  const [showDraftRecovery, setShowDraftRecovery] = useState(hasDraft);
+  // Only ask "Ituloy kung saan ka huminto?" mid-check, never over saved results
+  // (e.g. coming back from a benefit's detail page).
+  const [showDraftRecovery, setShowDraftRecovery] = useState(hasDraft && step !== 8);
 
   const [formData, setFormData] = useState({
     // Personal Info
@@ -1881,6 +1886,7 @@ const EligibilityChecker = () => {
       });
 
       const eligibleCount = eligibleBenefits.filter(b => b.isEligible).length;
+      track('check_done', { n: eligibleCount }); // the number only, never the answers
 
       setResults({
         benefits: eligibleBenefits,
@@ -2033,6 +2039,7 @@ const EligibilityChecker = () => {
           <ResultsView
             results={results}
             onRestart={() => {
+              track('check_start');
               setStep(1);
               setResults(null);
               localStorage.removeItem(RESULTS_STORAGE_KEY);

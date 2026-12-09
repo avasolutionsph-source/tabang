@@ -26,3 +26,6 @@ dist-ssr
 # Windows reserved names
 nul
 NUL
+
+# Marketing mockups and demo video (large files, kept locally)
+mockups/
