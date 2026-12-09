@@ -1,0 +1,9 @@
+# Netlify build settings (same as the UI: main → npm run build → dist).
+# Security headers live in public/_headers and SPA routing in public/_redirects.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 7 needs Node 20.19+.
+  NODE_VERSION = "22"
