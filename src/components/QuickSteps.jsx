@@ -4,6 +4,7 @@
 import {
   User, Briefcase, Users, HeartHandshake, Check, Minus, Plus,
 } from 'lucide-react';
+import { statusesOf, toggleStatus, toggleInList, inList } from '../utils/employment';
 
 // eslint-disable-next-line react-refresh/only-export-components -- step list shared with the checker
 export const QUICK_STEPS = [
@@ -30,15 +31,17 @@ const Question = ({ label, hint, children }) => (
   </div>
 );
 
-// Single choice: a row of pills.
-const Choice = ({ options, value, onChange }) => (
-  <div className="flex flex-wrap gap-2">
+// A row of pills. Single choice by default; with `multi`, value is an array
+// and each pill toggles (shown with a check so it reads as "pick several").
+const Choice = ({ options, value, onChange, multi = false }) => (
+  <div className="flex flex-wrap gap-2" role={multi ? 'group' : undefined}>
     {options.map((o) => {
-      const active = value === o.value;
+      const active = multi ? (value || []).includes(o.value) : value === o.value;
       return (
         <button
           key={String(o.value)}
           type="button"
+          aria-pressed={active}
           onClick={() => onChange(o.value)}
           className={`px-4 py-2.5 rounded-xl text-sm font-medium border transition active:scale-[0.97] ${
             active
@@ -46,6 +49,7 @@ const Choice = ({ options, value, onChange }) => (
               : 'bg-surface border-transparent text-foreground hover:border-brand-200'
           }`}
         >
+          {multi && active && <Check className="inline w-4 h-4 -ml-1 mr-1 align-[-3px]" strokeWidth={3} />}
           {o.label}
         </button>
       );
@@ -172,18 +176,29 @@ export const StepAboutYou = ({ formData, set }) => {
 
 const JOB_CHIPS = ['Magsasaka', 'Mangingisda', 'Driver', 'Vendor'];
 
-export const StepWork = ({ formData, set }) => (
+export const StepWork = ({ formData, set }) => {
+  const statuses = statusesOf(formData);
+  const toggle = (v) => {
+    const next = toggleStatus(statuses, v);
+    set({
+      employmentStatuses: next,
+      employmentStatus: next[0] || '', // kept for older code paths
+      // keep the matching ticks in later steps in sync
+      isOFW: v === 'ofw' ? next.includes('ofw') : formData.isOFW,
+      isStudent: v === 'student' ? next.includes('student') : formData.isStudent,
+      isGovernmentEmployee: next.includes('employed') ? formData.isGovernmentEmployee : false,
+    });
+  };
+
+  return (
   <div className="space-y-3 animate-fade-in">
     <StepTitle icon={Briefcase} title="Trabaho at kita" subtitle="Para malaman kung anong tulong ang bagay sa iyo" />
 
-    <Question label="Ano ang kalagayan mo sa trabaho?">
+    <Question label="Ano ang kalagayan mo sa trabaho?" hint="Piliin lahat ng tugma, hal. may trabaho at nag-aaral din.">
       <Choice
-        value={formData.employmentStatus}
-        onChange={(v) => set({
-          employmentStatus: v,
-          isOFW: v === 'ofw' ? true : formData.isOFW,
-          isStudent: v === 'student' ? true : formData.isStudent,
-        })}
+        multi
+        value={statuses}
+        onChange={toggle}
         options={[
           { value: 'employed', label: 'May trabaho' },
           { value: 'self-employed', label: 'Sariling negosyo' },
@@ -196,7 +211,7 @@ export const StepWork = ({ formData, set }) => (
           { value: 'homemaker', label: 'Nasa bahay' },
         ]}
       />
-      {formData.employmentStatus === 'employed' && (
+      {statuses.includes('employed') && (
         <div className="mt-3">
           <Tick
             checked={formData.isGovernmentEmployee}
@@ -207,7 +222,7 @@ export const StepWork = ({ formData, set }) => (
       )}
     </Question>
 
-    <Question label="Ano ang hanapbuhay mo?" hint="Opsyonal. May tulong para sa magsasaka, mangingisda at driver.">
+    <Question label="Ano ang hanapbuhay mo?" hint="Opsyonal. Puwedeng higit sa isa. May tulong para sa magsasaka, mangingisda at driver.">
       <input
         type="text"
         value={formData.occupation}
@@ -217,8 +232,10 @@ export const StepWork = ({ formData, set }) => (
       />
       <div className="flex flex-wrap gap-2 mt-2">
         {JOB_CHIPS.map((j) => (
-          <button key={j} type="button" onClick={() => set({ occupation: j })}
-            className={`px-3 py-1.5 rounded-full text-xs font-medium ${formData.occupation === j ? 'bg-brand-500 text-white' : 'bg-surface text-foreground'}`}>
+          <button key={j} type="button" aria-pressed={inList(formData.occupation, j)}
+            onClick={() => set({ occupation: toggleInList(formData.occupation, j) })}
+            className={`px-3 py-1.5 rounded-full text-xs font-medium ${inList(formData.occupation, j) ? 'bg-brand-500 text-white' : 'bg-surface text-foreground'}`}>
+            {inList(formData.occupation, j) && <Check className="inline w-3.5 h-3.5 -ml-0.5 mr-1 align-[-2px]" strokeWidth={3} />}
             {j}
           </button>
         ))}
@@ -240,7 +257,8 @@ export const StepWork = ({ formData, set }) => (
       </div>
     </Question>
   </div>
-);
+  );
+};
 
 // ---------- Step 3: Pamilya at sitwasyon ----------
 
@@ -279,7 +297,12 @@ export const StepFamily = ({ formData, set }) => {
           </Tick>
         )}
 
-        <Tick checked={formData.isStudent} onChange={(v) => set({ isStudent: v })} label="Nag-aaral ako ngayon">
+        <Tick checked={formData.isStudent} label="Nag-aaral ako ngayon"
+          onChange={(v) => {
+            const s = statusesOf(formData).filter((x) => x !== 'student');
+            const next = v ? [...s, 'student'] : s;
+            set({ isStudent: v, employmentStatuses: next, employmentStatus: next[0] || '' });
+          }}>
           <div>
             <SubLabel>Antas</SubLabel>
             <Choice value={formData.studentLevel} onChange={(v) => set({ studentLevel: v })}
@@ -370,7 +393,7 @@ export const StepNeeds = ({ formData, set }) => (
             <SubLabel>Ilang buwan ka nang naghuhulog?</SubLabel>
             <Choice value={formData.sssContributions} onChange={(v) => set({ sssContributions: v })} options={SSS_RANGES} />
           </div>
-          {['unemployed', 'displaced'].includes(formData.employmentStatus) && (
+          {statusesOf(formData).some((s) => s === 'unemployed' || s === 'displaced') && (
             <Tick checked={formData.isInvoluntarilySeparated} onChange={(v) => set({ isInvoluntarilySeparated: v })}
               label="Natanggal sa trabaho nang hindi ko kagustuhan" />
           )}

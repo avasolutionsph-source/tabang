@@ -1,7 +1,7 @@
 // Tabang service worker: makes the app open offline once visited.
 // Pages: network first, falling back to the cached app shell.
 // Files (JS, CSS, images, fonts): served from cache, refreshed in the background.
-const CACHE = 'tabang-v8';
+const CACHE = 'tabang-v9';
 const SHELL = [
   '/',
   '/index.html',

@@ -4,6 +4,7 @@ import { useApp } from '../context/AppContext';
 import benefitsData from '../data/benefits.json';
 import ResultsView from '../components/ResultsView';
 import { track } from '../utils/track';
+import { statusesOf } from '../utils/employment';
 import { QUICK_STEPS, StepAboutYou, StepWork, StepFamily, StepNeeds } from '../components/QuickSteps';
 
 // Auto-save key for localStorage
@@ -61,6 +62,7 @@ const EligibilityChecker = () => {
     isRegisteredVoter: false,
     // Employment & Income - More detailed
     employmentStatus: '',
+    employmentStatuses: [], // multi-select; see utils/employment.js
     employmentType: '', // regular, contractual, casual, project-based
     occupation: '',
     monthlyIncome: '',
@@ -260,6 +262,9 @@ const EligibilityChecker = () => {
     setTimeout(() => {
       const age = calculateAge(formData.birthDate);
       const income = parseInt(formData.monthlyIncome) || 0;
+      // Work status is multi-select (e.g. working AND studying).
+      const jobs = statusesOf(formData);
+      const hasJob = (st) => jobs.includes(st);
       const eligibleBenefits = [];
 
       // Define eligibility rules for each benefit
@@ -443,7 +448,7 @@ const EligibilityChecker = () => {
               matchedCriteria.push('Income-eligible for livelihood support');
               priorityScore += 25;
             }
-            if (formData.employmentStatus === 'employed') {
+            if (hasJob('employed')) {
               reasons.push('Priority for unemployed/underemployed');
             } else {
               matchedCriteria.push('Needs livelihood assistance');
@@ -464,7 +469,7 @@ const EligibilityChecker = () => {
               matchedCriteria.push('Age eligible (18+)');
               priorityScore += 15;
             }
-            if (formData.employmentStatus === 'employed') {
+            if (hasJob('employed')) {
               isEligible = false;
               reasons.push('Must be displaced, unemployed, or underemployed');
             } else {
@@ -490,7 +495,7 @@ const EligibilityChecker = () => {
               matchedCriteria.push('Age eligible');
               priorityScore += 15;
             }
-            if (formData.employmentStatus !== 'self-employed' && formData.employmentStatus !== 'unemployed') {
+            if (!hasJob('self-employed') && !hasJob('unemployed')) {
               reasons.push('Ideal for self-employed or those wanting to start business');
             } else {
               matchedCriteria.push('Suitable for livelihood grant');
@@ -540,7 +545,7 @@ const EligibilityChecker = () => {
               matchedCriteria.push('Age within 18-30');
               priorityScore += 20;
             }
-            if (formData.employmentStatus === 'employed') {
+            if (hasJob('employed')) {
               isEligible = false;
               reasons.push('Must be new graduate or out-of-school youth');
             } else {
@@ -747,7 +752,7 @@ const EligibilityChecker = () => {
             matchedCriteria.push('Open to all Filipinos');
             priorityScore += 15;
             // Priority for unemployed and those needing skills
-            if (formData.employmentStatus === 'unemployed' || formData.employmentStatus === 'displaced') {
+            if (hasJob('unemployed') || hasJob('displaced')) {
               matchedCriteria.push('Unemployed/displaced (priority for skills training)');
               priorityScore += 20;
             }
@@ -1096,7 +1101,7 @@ const EligibilityChecker = () => {
               matchedCriteria.push('Has 36+ SSS contributions');
               priorityScore += 25;
             }
-            if (formData.employmentStatus !== 'employed' && formData.employmentStatus !== 'self-employed') {
+            if (!hasJob('employed') && !hasJob('self-employed')) {
               reasons.push('Should be currently employed');
             } else {
               matchedCriteria.push('Currently employed');
@@ -1520,7 +1525,7 @@ const EligibilityChecker = () => {
             if (formData.isSoloParent) sectors.push('Solo parent');
             if (formData.isIn4Ps) sectors.push('4Ps member');
             if (sectorJob) sectors.push('Farmer / fisherfolk / driver');
-            if (formData.employmentStatus === 'employed' && income > 0 && income <= 12480) sectors.push('Minimum-wage earner (10 kg/month)');
+            if (hasJob('employed') && income > 0 && income <= 12480) sectors.push('Minimum-wage earner (10 kg/month)');
             if (sectors.length === 0) {
               isEligible = false;
               reasons.push('For seniors, PWDs, solo parents, 4Ps, farmers, fisherfolk, drivers and minimum-wage earners');
@@ -1827,7 +1832,7 @@ const EligibilityChecker = () => {
             if (age < 15 || age > 30) {
               isEligible = false;
               reasons.push('For youth aged 15–30');
-            } else if (!formData.isStudent && formData.employmentStatus !== 'unemployed' && formData.employmentStatus !== 'student') {
+            } else if (!formData.isStudent && !hasJob('unemployed') && !hasJob('student')) {
               isEligible = false;
               reasons.push('For students and out-of-school youth');
             } else {
@@ -1924,6 +1929,7 @@ const EligibilityChecker = () => {
       yearsInNaga: '30',
       isRegisteredVoter: true,
       employmentStatus: 'unemployed',
+      employmentStatuses: ['unemployed'],
       employmentType: '',
       occupation: 'Former Vendor',
       monthlyIncome: '8000',
