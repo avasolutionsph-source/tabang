@@ -1,8 +1,9 @@
 // The checker's question steps: 4 short screens, mostly tap-to-answer.
 // Only questions the eligibility rules actually use are asked; follow-up
 // questions appear only when the answer above them makes them relevant.
+import { useEffect, useRef, useState } from 'react';
 import {
-  User, Briefcase, Users, HeartHandshake, Check, Minus, Plus,
+  User, Briefcase, Users, HeartHandshake, Check, Minus, Plus, ChevronDown,
 } from 'lucide-react';
 import { statusesOf, toggleStatus, toggleInList, inList } from '../utils/employment';
 
@@ -31,9 +32,112 @@ const Question = ({ label, hint, children }) => (
   </div>
 );
 
-// A row of pills. Single choice by default; with `multi`, value is an array
-// and each pill toggles (shown with a check so it reads as "pick several").
-const Choice = ({ options, value, onChange, multi = false }) => (
+// A dropdown for questions with many answers, so the screen isn't a wall of
+// pills. Single: picking closes it. Multi: each row toggles, "Tapos" closes.
+// The list opens in the flow (pushing what's below down) rather than floating,
+// so it never covers the question or hides behind the sticky Susunod bar.
+const Dropdown = ({ options, value, onChange, multi = false, placeholder }) => {
+  const [open, setOpen] = useState(false);
+  const ref = useRef(null);
+  const panelRef = useRef(null);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    // Bring the whole list into view, clear of the sticky Bumalik/Susunod bar.
+    const panel = panelRef.current;
+    if (panel) {
+      const hidden = panel.getBoundingClientRect().bottom - (window.innerHeight - 110);
+      if (hidden > 0) window.scrollBy({ top: hidden, behavior: 'smooth' });
+    }
+    const close = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); };
+    const esc = (e) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('pointerdown', close);
+    document.addEventListener('keydown', esc);
+    return () => {
+      document.removeEventListener('pointerdown', close);
+      document.removeEventListener('keydown', esc);
+    };
+  }, [open]);
+
+  const isOn = (v) => (multi ? (value || []).includes(v) : value === v);
+  const picked = options.filter((o) => isOn(o.value));
+  const summary = picked.length === 0
+    ? (placeholder || (multi ? 'Pumili (puwedeng higit sa isa)' : 'Pumili'))
+    : picked.length <= 2
+      ? picked.map((o) => o.label).join(', ')
+      : `${picked[0].label}, ${picked[1].label} +${picked.length - 2}`;
+
+  return (
+    <div ref={ref}>
+      <button
+        type="button"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+        className={`w-full flex items-center gap-2 px-4 py-3 rounded-xl border text-left text-sm font-medium transition ${
+          open ? 'border-brand-500 bg-white' : 'border-line bg-surface hover:border-brand-200'
+        }`}
+      >
+        <span className={`flex-1 truncate ${picked.length ? 'text-foreground' : 'text-muted'}`}>{summary}</span>
+        {multi && picked.length > 0 && (
+          <span className="text-xs font-bold text-white bg-brand-500 rounded-full min-w-5 h-5 px-1.5 flex items-center justify-center">
+            {picked.length}
+          </span>
+        )}
+        <ChevronDown className={`w-4 h-4 text-muted flex-shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} />
+      </button>
+
+      {open && (
+        <div ref={panelRef} className="mt-1.5 bg-white border border-line rounded-xl shadow-md overflow-hidden">
+          <ul role="listbox" aria-multiselectable={multi || undefined} className="max-h-72 overflow-y-auto py-1">
+            {options.map((o) => {
+              const on = isOn(o.value);
+              return (
+                <li key={String(o.value)} role="option" aria-selected={on}>
+                  <button
+                    type="button"
+                    onClick={() => { onChange(o.value); if (!multi) setOpen(false); }}
+                    className={`w-full flex items-center gap-3 px-4 py-3 text-left text-sm transition ${
+                      on ? 'bg-brand-50 text-brand-700 font-semibold' : 'text-foreground hover:bg-surface'
+                    }`}
+                  >
+                    {multi && (
+                      <span className={`w-5 h-5 rounded-md flex items-center justify-center flex-shrink-0 border-2 ${
+                        on ? 'bg-brand-500 border-brand-500' : 'border-line'
+                      }`}>
+                        {on && <Check className="w-3.5 h-3.5 text-white" strokeWidth={3} />}
+                      </span>
+                    )}
+                    <span className="flex-1">{o.label}</span>
+                    {!multi && on && <Check className="w-4 h-4 text-brand-500" strokeWidth={3} />}
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+          {multi && (
+            <div className="border-t border-line p-2">
+              <button type="button" onClick={() => setOpen(false)}
+                className="w-full py-2.5 rounded-lg bg-brand-500 text-white text-sm font-semibold active:scale-[0.98]">
+                Tapos
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+};
+
+// Answers to pick from. Short lists (3 or fewer) are a row of pills you can
+// see at a glance; longer lists fold into a dropdown. Single choice by
+// default; with `multi`, value is an array and each pill toggles.
+const Choice = (props) => {
+  if (props.options.length > 3) return <Dropdown {...props} />;
+  return <Pills {...props} />;
+};
+
+const Pills = ({ options, value, onChange, multi = false }) => (
   <div className="flex flex-wrap gap-2" role={multi ? 'group' : undefined}>
     {options.map((o) => {
       const active = multi ? (value || []).includes(o.value) : value === o.value;

@@ -178,11 +178,13 @@ body {
   padding: 0;
 }
 
+/* The page (window) scrolls, not #root. `clip` trims sideways overflow
+   without making #root a scroll box, which would stop position: sticky
+   (the Bumalik/Susunod bar) from sticking. Old browsers fall back to hidden. */
 #root {
   height: 100%;
-  overflow-y: auto;
   overflow-x: hidden;
-  -webkit-overflow-scrolling: touch;
+  overflow-x: clip;
 }
 
 body {
